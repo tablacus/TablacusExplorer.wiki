@@ -6,4 +6,6 @@ Options -> List -> Date
 
 > ddd, dd MMM yyyy hh:mm:ss tt
 
+* Case sensitive
+
 [Formatted Date and Time Strings](https://msdn.microsoft.com/en-us/library/cc194815.aspx)

@@ -1,0 +1,1 @@
+![options menus help](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/menus_help.png)

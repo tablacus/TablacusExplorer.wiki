@@ -1,1 +1,1 @@
-![options addons getaddons](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/getaddons.png)
+![options addons getaddons](https://github.com/tablacus/TablacusExplorer/wiki/image/options/getaddons.png)

@@ -1,1 +1,1 @@
-![options menus background](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/menus_background.png)
+![options menus background](https://github.com/tablacus/TablacusExplorer/wiki/image/options/menus_background.png)

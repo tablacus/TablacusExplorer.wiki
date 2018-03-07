@@ -1,1 +1,1 @@
-![options mouse](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/mouse.png)
+![options mouse](https://github.com/tablacus/TablacusExplorer/wiki/image/options/mouse.png)

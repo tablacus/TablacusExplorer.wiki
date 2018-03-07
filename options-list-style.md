@@ -1,1 +1,1 @@
-![options list style](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/list_style.png)
+![options list style](https://github.com/tablacus/TablacusExplorer/wiki/image/options/list_style.png)

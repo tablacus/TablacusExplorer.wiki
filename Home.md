@@ -1,11 +1,25 @@
 Welcome to the Tablacus Explorer wiki!
 
 # General
-- [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [FAQ](https://github.com/tablacus/TablacusExplorer/wiki/FAQ)
+
+
+# Addons
+- [Getting Addons](https://github.com/tablacus/TablacusExplorer/wiki/options-addons-getaddons)
 - [Add-ons](https://github.com/tablacus/TablacusExplorerAddons/wiki)
 
-# Customization
+# Options
+ - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)
+ - [Mouse](https://github.com/tablacus/TablacusExplorer/wiki/options-mouse)
+
+## Elements
+ - [List](https://github.com/tablacus/TablacusExplorer/wiki/options-list)
+ - [List Style](https://github.com/tablacus/TablacusExplorer/wiki/options-list-style)
+ - [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs)
+ - [Tabs Advanced](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs-advanced)
+ - [Tree](https://github.com/tablacus/TablacusExplorer/wiki/options-tree)
+ - [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root)
+
 ## Menus
 - [Default](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-default)
 - [Context](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-context)
@@ -22,3 +36,6 @@ Welcome to the Tablacus Explorer wiki!
 - [System]()
 - [Alias]()
 
+# Formatting
+- [Date and Time Format](https://github.com/tablacus/TablacusExplorer/wiki/date-and-time-format)
+- [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)

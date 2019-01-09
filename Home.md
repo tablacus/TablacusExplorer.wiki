@@ -32,9 +32,9 @@ Welcome to the Tablacus Explorer wiki!
 - [Favorites](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-favorites)
 - [Tools](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-tools)
 - [Help](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-help)
-- [System Tray]()
-- [System]()
-- [Alias]()
+- [System Tray](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-system-tray)
+- [System](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-system)
+- [Alias](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-alias)
 
 # Formatting
 - [Date and Time Format](https://github.com/tablacus/TablacusExplorer/wiki/date-and-time-format)

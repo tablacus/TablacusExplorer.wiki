@@ -1,0 +1,1 @@
+Adds menu entries to the right-click context menu when clicking the main window border header, or the application icon to the top left corner of the application window

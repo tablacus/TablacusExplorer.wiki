@@ -36,6 +36,7 @@ Welcome to the Tablacus Explorer wiki!
 - [System](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-system)
 - [Alias](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-alias)
 
-# Formatting
+# Scripting and Markup
 - [Date and Time Format](https://github.com/tablacus/TablacusExplorer/wiki/date-and-time-format)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
+- [Example Scripts](https://gist.github.com/tablacus)

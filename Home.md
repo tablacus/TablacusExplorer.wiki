@@ -40,4 +40,5 @@ Welcome to the Tablacus Explorer wiki!
 # Scripting and Markup
 - [Date and Time Format](https://github.com/tablacus/TablacusExplorer/wiki/date-and-time-format)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
+- [Filters](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
 - [Example Scripts](https://gist.github.com/tablacus)

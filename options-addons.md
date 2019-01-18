@@ -1,5 +1,7 @@
 ![options addons](https://github.com/tablacus/TablacusExplorer/wiki/image/options/addons.png)
 
+## Button to Access Addon Options
+
 You can add a button to the interface (in a menu, toolbar, or context menu) to open a user preferences window for a specific addon.
 
 Change the entry type to Javascript _JScript_ and under options enter `AddonOptions("AddonID")`, where `AddonID` is the unique identifier for the desired addon.

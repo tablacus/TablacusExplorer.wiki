@@ -7,6 +7,7 @@ Welcome to the Tablacus Explorer wiki!
 # Addons
 - [Getting Addons](https://github.com/tablacus/TablacusExplorer/wiki/options-addons-getaddons)
 - [Add-ons](https://github.com/tablacus/TablacusExplorerAddons/wiki)
+- [Addon Options](https://github.com/tablacus/TablacusExplorer/wiki/options-addons)
 
 # Options
  - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)

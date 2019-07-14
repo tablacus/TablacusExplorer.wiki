@@ -36,13 +36,20 @@ You can start mouse gestures on the right button, middle button, X1 button or th
 Double-click will piled up "11", and the like button number.
 
 ## Mouse buttons
-```
-Left button: 1, Right button: 2, Wheel click: 3, X1 button: 4, X2 button: 5, Wheel up:8, Wheel down:9
-```
+
+* Left button: 1
+* Right button: 2
+* Wheel click: 3
+* X1 button: 4
+* X2 button: 5
+* Wheel up:8
+* Wheel down:9
+
 The key you press when you start mouse gesture
-```
-Shift: S, Ctrl: C, Alt: A
-```
+
+* Shift: S
+* Ctrl: C
+* Alt: A
 
 ## Alias
 Run that apply with the text entered in the address bar.

@@ -42,3 +42,4 @@ Welcome to the Tablacus Explorer wiki!
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [Filters and Queries](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
 - [Example Scripts](https://gist.github.com/tablacus)
+- [Advanced Scripting and Customization Examples](https://www.penflip.com/LightTempler/tablacus-explorer) @ Penflip

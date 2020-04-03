@@ -2,6 +2,12 @@
 
 ![Options List](https://github.com/tablacus/TablacusExplorer/wiki/image/options/list.png)
 
+## Quick Access Pane
+
+You can show the explorer native favorites or Quick Access panel by right-clicking on the tab and activating the _Show Frames_ option
+
+![Options List](https://user-images.githubusercontent.com/5156977/78367709-806ca180-75fd-11ea-8431-a7c2192289d0.png)
+
 ## Permanent Filters
 
 Under _Options > List > Filter_ you can setup persistent filters to permanently hide your files.

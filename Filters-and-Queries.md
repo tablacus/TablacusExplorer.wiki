@@ -18,7 +18,7 @@ Special folders are represented by a number
 - Computer `17`
 - Recycle Bin `10`
 
-##Queries
+## Queries
 
 Query result list is represented as query:
 - History `history:`

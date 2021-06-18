@@ -40,4 +40,4 @@ If this is displayed, click "More info", then "Run anyway".
 
 ![](https://github.com/tablacus/TablacusExplorer/wiki/image/installation/10.png)
 
-![](https://github.com/tablacus/TablacusExplorer/wiki/image/installation/10.png)
+![](https://github.com/tablacus/TablacusExplorer/wiki/image/installation/11.png)

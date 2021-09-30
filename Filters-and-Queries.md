@@ -7,7 +7,7 @@
 
 ### Examples
 - `Photo_?` - Matches `Photo_0`, `Photo_1 `, `Photo_2` and `Photo_A`, bot not `Photo` or `Photo10`
-- `Photo_*` - Matches `Photo_0`, `Photo1 `, `Photo_200` and `Photo_Vacations`, bot not `Photos` or `PhotoVacation`
+- `Photo_*` - Matches `Photo_0`, `Photo_1 `, `Photo_200` and `Photo_Vacations`, bot not `Photos` or `PhotoVacation`
 - `Photo_?;Photo_*` - Matches any of the above
 - Local and network file folders `?:\*;\\*`
 

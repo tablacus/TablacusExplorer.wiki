@@ -8,6 +8,7 @@
 
 Type
 `JScript`
+
 Options
 ```js
 OpenHttpRequest("https://api.github.com/repos/tablacus/TablacusExplorer/releases", "http", "CheckUpdate2");

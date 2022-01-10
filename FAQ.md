@@ -8,7 +8,7 @@ A: Please use an add-on ["No emphasis"](https://github.com/tablacus/TablacusExpl
 
 ![No emphasis](https://user-images.githubusercontent.com/5156977/33268647-59d3415e-d3c1-11e7-9044-91074e2e01ec.png)
 
-**Q: How do i add a Button to open a Windows command prompt in the current folder?**
+**Q: How do I add a toolbar button that opens a Windows command prompt in the current folder?**
 
 A:
 1. Click "+"(Add) button

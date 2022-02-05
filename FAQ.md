@@ -1,4 +1,4 @@
-# Even if you use add-ons "Stripes" or "Stripes lite", the name column is white.
+# Even if I use add-ons "Stripes" or "Stripes lite", the name column is white.
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
 **Answer:** 
 Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
@@ -15,7 +15,7 @@ Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sor
 7. ![](https://user-images.githubusercontent.com/5156977/148685811-971537dc-f54d-456b-98bd-9c818ce7a499.png)
 8. Done. (Another way, including how to get a Powershell window, is documented [here](https://github.com/tablacus/TablacusExplorer/issues/531).)
 
-# How can I set new tab position and path?
+# How can I set the position and path for a new tab?
 **Answer:** 
 You have to install the "tab position" add-on. Then, in the options of this add-on select "last".
 image::https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png[img3]

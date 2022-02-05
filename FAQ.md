@@ -18,7 +18,7 @@ Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sor
 # How can I set the position and path for a new tab?
 **Answer:** 
 You have to install the "tab position" add-on. Then, in the options of this add-on select "last".
-image::https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png[img3]
+![](https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png)
 
 To choose the path of the new tab go to Tools --> Options --> Tabs --> Browse.
 From "Browse" you choose the folder that will open in the "New tab".

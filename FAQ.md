@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
 **Answer:** 
 Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
-![image](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
+![](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
 
 # How to add a button that opens a CMD-Prompt (or Powershell) set to the current folder?
 **Answer:** 

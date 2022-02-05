@@ -1,0 +1,24 @@
+# Even if you use add-ons "Stripes" or "Stripes lite", the name column is white.
+![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
+**Answer:** 
+Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
+![image](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
+
+# How to add a button that opens a CMD-Prompt (or Powershell) set to the current folder?
+**Answer:** 
+1. Click "+"(Add) button
+2. ![](https://user-images.githubusercontent.com/5156977/148685331-0b620cf1-9dd7-4a74-bac9-3d2db1854350.png)
+3. Enter CMD to Name.
+4. Choose Exec in Type.
+5. Enter `cmd /k cd /d %Current%` to Options.
+6. Click Save and OK.
+7. ![](https://user-images.githubusercontent.com/5156977/148685811-971537dc-f54d-456b-98bd-9c818ce7a499.png)
+8. Done. (Another way, including how to get a Powershell window, is documented [here](https://github.com/tablacus/TablacusExplorer/issues/531).)
+
+# How can I set new tab position and path?
+**Answer:** 
+You have to install the "tab position" add-on. Then, in the options of this add-on select "last".
+image::https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png[img3]
+
+To choose the path of the new tab go to Tools --> Options --> Tabs --> Browse.
+From "Browse" you choose the folder that will open in the "New tab".

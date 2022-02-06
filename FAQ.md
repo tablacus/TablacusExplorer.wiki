@@ -2,13 +2,16 @@
 **Answer:** 
 Use "Application Icon" add-on to change TE icon to something else.
 
-# Even if I use add-ons "Stripes" or "Stripes lite", the name column is white.
+# How to fix white name column?
+If your name column looks like this:
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
+
 **Answer:** 
 Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
 ![](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
 
 # How to add a button that opens a CMD-Prompt (or Powershell) set to the current folder?
+
 **Answer:** 
 1. Click "+"(Add) button
 2. ![](https://user-images.githubusercontent.com/5156977/148685331-0b620cf1-9dd7-4a74-bac9-3d2db1854350.png)

@@ -1,3 +1,7 @@
+# How can I change Tablacus' application icon?
+**Answer:** 
+Use "Application Icon" add-on to change TE icon to something else.
+
 # Even if I use add-ons "Stripes" or "Stripes lite", the name column is white.
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
 **Answer:** 

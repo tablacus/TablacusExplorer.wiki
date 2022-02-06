@@ -3,7 +3,7 @@
 Use "Application Icon" add-on to change TE icon to something else.
 
 # How to fix white name column?
-If your name column looks like this:
+If your name column looks like (no alternating background color aka. "stripes"):
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
 
 **Answer:** 

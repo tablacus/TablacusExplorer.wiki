@@ -6,10 +6,12 @@ Use "Application Icon" add-on to change TE icon to something else.
 If your name column looks like this: 
 
 ![image](https://user-images.githubusercontent.com/5156977/33268703-88f35cb2-d3c1-11e7-93ef-0b5504235292.png)
+
 (no alternating background color aka. "stripes")
 
 **Answer:** 
 Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
+
 ![](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
 
 # How to add a button that opens a CMD-Prompt (or Powershell) set to the current folder?
@@ -27,6 +29,7 @@ Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sor
 # How can I set the position and path for a new tab?
 **Answer:** 
 You have to install the "tab position" add-on. Then, in the options of this add-on select "last".
+
 ![](https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png)
 
 To choose the path of the new tab go to Tools --> Options --> Tabs --> Browse.

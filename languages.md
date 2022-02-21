@@ -2,7 +2,7 @@
 ## Available
 
 Tablacus Explorer supports selecting the language of its GUI.
-Actually (Feb 2022) there are 18 languages available:
+Actually (Feb 2022) there are 18 [languages](https://tablacus.github.io/TablacusExplorerAddons/language.html) available:
 
 - English (en)
 - French (fr)

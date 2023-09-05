@@ -1,1 +1,0 @@
-![options list style](https://github.com/tablacus/TablacusExplorer/wiki/image/options/list_style.png)

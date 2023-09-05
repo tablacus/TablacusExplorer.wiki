@@ -1,0 +1,1 @@
+These options affect the appearance and behavior of file lists.

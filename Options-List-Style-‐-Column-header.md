@@ -1,12 +1,12 @@
 **Column header**  
-Show a column heading  
+Show column headings  
 
 **Column header details only**  
-Show a column heading under Details view. Do not show any under other views. This option is effective only when "Column header" is ticked.  
+Show column headings in Details view. Do not show any in other views. This option is effective only when "Column header" is ticked.  
 
-|Options||Column heading|||
+|Options||Show column headings|||
 |---|---|---|---|---|
-|Column header|Column header details only|Details view|others||
+|Column header|Column header details only|Details view|Other views||
 |Yes|No|Yes|Yes|(Default)|
 |Yes|Yes|Yes|No||
 |No|No / Yes|No|No||

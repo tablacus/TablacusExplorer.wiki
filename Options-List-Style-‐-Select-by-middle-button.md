@@ -4,4 +4,4 @@ Click mouse middle button
 
 You must have
 * enabled "Double-click to open an item" (in "Windows Control Panel > Folder Options"), and
-* removed record "3" of "List" and "List(Background)" in "Mouse" add-on
+* removed record "3" of "List" and "List(Background)" in [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) add-on

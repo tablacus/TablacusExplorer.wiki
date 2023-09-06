@@ -1,0 +1,4 @@
+**Use check boxes to select items**  
+**Check boxes (XP)**  
+
+You must use "Check box" add-on to enable check box selection. TE will not work properly if you enable this option alone.

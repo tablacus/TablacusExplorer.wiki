@@ -15,4 +15,4 @@ The folder views may then be overridden by these add-ons (if used):
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
 * [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
 
-However, this override sometimes does not work unexpectedly. You can turn this option off to solve the problem. See [Issue #682](https://github.com/tablacus/TablacusExplorer/issues/682).
+However, this override sometimes unexpectedly does not work. You can turn this option off to solve the problem. See [Issue #682](https://github.com/tablacus/TablacusExplorer/issues/682).

@@ -1,0 +1,1 @@
+Color the background of sort key column with very light blue in Details view on XP. You may get a background color problem if you turn on this option on Vista and up.

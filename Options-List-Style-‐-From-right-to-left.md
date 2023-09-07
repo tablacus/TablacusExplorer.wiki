@@ -1,1 +1,1 @@
-Support Right-To-Left language such as Arabic, which is your Windows edition.
+Support Right-To-Left language such as Arabic, which your Windows edition should be.

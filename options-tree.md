@@ -1,1 +1,0 @@
-![options tree](https://github.com/tablacus/TablacusExplorer/wiki/image/options/tree.png)

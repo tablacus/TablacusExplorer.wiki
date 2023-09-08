@@ -1,3 +1,7 @@
+_Work in progress_
+
+---
+
 **General**  
 Show or hide the folder tree  
 
@@ -6,12 +10,12 @@ Width of folder tree pane
 
 These options affect the appearance and behavior of folder trees:
 * Enumeration
-	* Folders
-	* Not folders
-	* Include hidden items / Hide protected operating system files
-	* Internet
+	* [Folders](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Folders)
+	* [Not folders](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Not-folders)
+	* [Include hidden items / Hide protected operating system files](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Hidden-items)
+	* [Internet](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Internet)
 
-These options are non-functional:
+These options are probably non-functional:
 * Enumeration
 	* Net printer search
 	* Shareable

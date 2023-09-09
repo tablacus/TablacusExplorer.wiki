@@ -1,6 +1,6 @@
-Show these under "Internet" node:
+Show these items under "Internet" node:
 * FTP server
-* TE query result lists (made through an add-on such as [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history))
+* TE query result list (made through an add-on such as [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history))
 
 **No (Default)**  
 ![ftp-d](https://github.com/tablacus/TablacusExplorer/assets/34089121/b954bc6f-9fdc-423e-8d3a-59a967364ee5)

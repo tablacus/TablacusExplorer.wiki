@@ -1,4 +1,4 @@
-Show a thin border line around a file list.  
+Draw a thin border line around a file list.  
 Note: Restart TE to realize any change.
 
 **Yes (Default)**  

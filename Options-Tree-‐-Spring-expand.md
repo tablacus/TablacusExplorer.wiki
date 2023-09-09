@@ -11,5 +11,4 @@ The new selection is expanded. There is no change in the old selection.
 
 **Yes**  
 The new selection is expanded. The old selection is collapsed.  
-Sub-folders of the new selection show up. The old selection has collapsed.  
 ![sx-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/c3edc735-5973-4547-a76f-f11cbd815b44)

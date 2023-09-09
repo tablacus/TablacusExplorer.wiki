@@ -5,7 +5,7 @@ Enable filtering of file lists of folders in libraries
 Note: You may need to re-open the folder to realize any change.
 
 **No (Default)**  
-Filter does not work  
+Filter does NOT work  
 ![afl-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/6cd59a04-2fb5-419d-8abd-ffcc6479dc99)
 
 **Yes**  

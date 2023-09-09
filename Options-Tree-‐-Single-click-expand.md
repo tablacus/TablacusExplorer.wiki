@@ -8,5 +8,5 @@ There is no change in the old selection.
 ![scx-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/11b5e05c-0012-441b-903d-d5985efdf35d)
 
 **Yes**  
-The new selection is expanded. The old selection has collapsed.  
+The new selection is expanded. The old selection is collapsed.  
 ![scx-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/76d22ad5-914c-485a-87c6-cb04fb7d4c77)

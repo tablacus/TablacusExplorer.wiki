@@ -1,0 +1,1 @@
+Disable renaming upon F2 key pressed, double-click or context command.

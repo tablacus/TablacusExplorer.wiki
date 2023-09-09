@@ -1,4 +1,4 @@
-Show these items under "Internet" node:
+Show these items under "Internet":
 * FTP server
 * TE query result list (made through an add-on such as [History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history))
 

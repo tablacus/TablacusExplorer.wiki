@@ -10,3 +10,5 @@ There is no change in the old selection.
 **Yes**  
 The new selection is expanded. The old selection is collapsed.  
 ![scx-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/76d22ad5-914c-485a-87c6-cb04fb7d4c77)
+
+See: [Spring expand](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Spring-expand)

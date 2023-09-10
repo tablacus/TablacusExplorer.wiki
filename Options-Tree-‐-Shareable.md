@@ -2,7 +2,7 @@ Under "My Computer", list any item that is shareable when you (or TE) expand a n
 Under "Network", EXCLUDE network shares when you (or TE) expand a node.  
 
 **No (Default)**  
-![e-s-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/663b2ba7-d35e-4ed1-b035-93c9a85d244f)
+![e-nps-shr-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/70ceb518-a018-41c1-b65b-64a330dcf8bf)
 
 **Yes**  
-![e-s-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/25173e63-2dc1-485e-9883-3b8c7a637fc4)
+![e-shr-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/0226226d-4d9a-4b72-8231-e3f495def00f)

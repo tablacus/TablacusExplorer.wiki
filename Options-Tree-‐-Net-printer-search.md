@@ -2,7 +2,7 @@ Under "Network", list only network printers when you (or TE) expand a node. You 
 Note: There is a side effect that file items will also show up in other branches.
 
 **No (Default)**  
-![e-nps-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/3c2ee150-7e71-4d81-a33e-248fcca13995)
+![e-nps-shr-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/c6f15a4c-558b-4db6-84cd-a8f731c41ea9)
 
 **Yes**  
-![e-nps-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/d3b9c96c-ae07-447b-b6e6-72d0a19cf23f)
+![e-nps-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/455da900-e983-4fcf-8ad4-1b0c9f48787d)

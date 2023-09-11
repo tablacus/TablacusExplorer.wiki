@@ -1,6 +1,6 @@
 Enable filtering of file lists of folders in libraries
 * name filter ([Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar) / [Filter button](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbutton) add-on)
-* hidden filter (Tools > Options > List > Filter)
+* [permanent filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter) (Tools > Options > List > Filter)
 
 Note: You may need to re-open the folder to realize any change.
 

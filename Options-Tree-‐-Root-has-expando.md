@@ -1,4 +1,4 @@
-Show an expand/collapse button before each root.  
+Show an expand-collapse button before each root.  
 You must also opt for "[Buttons](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Buttons)".  
 
 **No (Default)**  

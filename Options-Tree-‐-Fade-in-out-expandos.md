@@ -1,5 +1,5 @@
-Fade in/out the expand-collapse buttons:
-- when your mouse pointer enters/leaves the folder tree pane
-- when the focus enters/leaves the folder tree pane by keyboard
+Fade in/out expand-collapse buttons when you enters/leaves a folder tree pane by:
+- mouse
+- keyboard (focus change)
 
 You must also opt for "[Buttons](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Buttons)".

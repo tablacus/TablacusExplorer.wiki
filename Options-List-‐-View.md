@@ -2,7 +2,7 @@
 * "Thumbnail" and "Thumbstrip" modes are non-functional on Vista and later.
 * Auto
 	- Windows automatically changes the template (folder view) of a folder to match the file type of the last file added or saved in the folder. This process is termed "Automatic Folder Type Discovery".
-	- TE applies the folder view regardless of "[File Explorer Options](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-File-Explorer-Options)" EXCEPT the view mode by default (due to Auto = No).
+	- TE applies the folder view (regardless of "[File Explorer Options](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-File-Explorer-Options)") EXCEPT the view mode by default (due to Auto = No).
 
 **Auto = No (Default)**  
 TE applies the folder view except the view mode.  

@@ -11,7 +11,7 @@ Example
 
 ---
 The folder views may then be overridden by these add-ons (if used):
-* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember)
+* [Remember folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/remember) (default)
 * [Take over folder view settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/takeoverfoldersettings)
 * [Folder settings](https://github.com/tablacus/TablacusExplorerAddons/wiki/foldersettings)
 

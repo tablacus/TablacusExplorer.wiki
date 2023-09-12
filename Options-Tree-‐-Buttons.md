@@ -1,4 +1,4 @@
-Show an expand/collapse button before each branch node  
+Show an expand-collapse button before each branch node  
 
 **Yes (Default)**  
 ![btn-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/caeab2f1-0f92-469c-9674-23a53c87e60e)

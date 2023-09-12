@@ -9,5 +9,5 @@ TE applies the folder view except the view mode.
 ![auto-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/e7d728af-493b-4a07-86c2-41d28240712d)
 
 **Auto = Yes**  
-TE applies the folder view in whole.  
+TE applies the folder view fully.  
 ![auto-y](https://github.com/tablacus/TablacusExplorer/assets/34089121/9ec622b4-bf1f-4181-9375-c188da9963bf)

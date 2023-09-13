@@ -1,4 +1,4 @@
-Enable Windows Explorer mode in which you can opt for "Details pane", "Preview pane" and "Navigation pane".
+Enable Windows Explorer mode in which you can opt for "Details pane", "Preview pane" and/or "Navigation pane".
 
 **No (Default)**  
 ![frame-n](https://github.com/tablacus/TablacusExplorer/assets/34089121/c6cd1e7f-a6d1-47f4-959a-71eac0b3c32f)

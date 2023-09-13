@@ -23,4 +23,6 @@ Custom format of date type columns
 |tt|Multi-character time-marker (AM / PM)|Local|
 |(others)|The character itself||
 
+Example: dddd, d/M/yyyy h:mm:sstt  
+
 See [Formatted Date and Time Strings](https://msdn.microsoft.com/en-us/library/cc194815.aspx) for more details.

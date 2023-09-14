@@ -1,1 +1,0 @@
-![options general](https://raw.githubusercontent.com/wiki/tablacus/TablacusExplorer/image/options/general.png)

@@ -1,0 +1,25 @@
+_Work in progress_
+
+---
+
+**Language**  
+Let you choose a language file.  
+Open button: Open TE language folder in a new tab.  
+Get Language file button: Choose a language file on TE web site.  
+
+**Left bar Width / Right bar Width**  
+Width of Left bar / Right bar (Add-ons > Options > Position)  
+
+**Tool bar icon / Internal Tool bar icon**  
+Default icon size on all bars (Add-ons > Options > Position)  
+
+**Menus**  
+Include hidden items  
+Icon  
+
+**Input**  
+[Auto complete](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-%E2%80%90-Auto-complete)  
+
+**Initialize config folder**  
+Move TE layout folder (under your TE folder in C:\Program Files) to your TE data folder (C:\Users\…\AppData\Roaming\Tablacus\Explorer).  
+This step is optional.

@@ -16,8 +16,8 @@ Advanced: 1n / 2n / 3n / 4n / 5n / 6n = KB / MB / GB / TB / PB / EB with n decim
 Network timeout  
 
 **Default**  
-* Yes (Default) - Apply the settings of this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to ALL tabs.
-* No - Apply the settings of this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to current tab only, except:
+* Yes (Default) - Apply the settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to ALL tabs.
+* No - Apply the settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to current tab only, except:
 	* List
 		* View - Auto
 		* Size

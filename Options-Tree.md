@@ -51,8 +51,8 @@ These options are probably non-functional:
 		* Refresh
 
 **Default**  
-* Yes (Default) - Apply the settings on this page and [Tree Root]() page to ALL tabs.
-* No - Apply the settings on this page and [Tree Root]() page to current tab only, except:
+* Yes (Default) - Apply the settings on this page and [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root) page to ALL tabs.
+* No - Apply the settings on this page and [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root) page to current tab only, except:
 	* Enumeration
 		* Internet
 

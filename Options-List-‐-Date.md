@@ -1,14 +1,14 @@
-Custom format of date type columns  
+Customize the format of date type columns  
 |Code|Description||
 |-|-|-|
 |d|Day of the month||
 |dd|Day of the month with leading zero||
-|ddd|Day of the week (3-letter abbreviation)|Local|
-|dddd|Day of the week|Local|
+|ddd|Day of the week (3-letter abbreviation)|In local language|
+|dddd|Day of the week|In local language|
 |M|Month||
 |MM|Month with leading zero||
-|MMM|Name of the month (3-letter abbreviation)|Local|
-|MMMM|Name of the month|Local|
+|MMM|Name of the month (3-letter abbreviation)|In local language|
+|MMMM|Name of the month|In local language|
 |yy|Year (last 2 digits)||
 |yyyy|Year||
 |h|Hours (12-hour clock)||
@@ -19,10 +19,9 @@ Custom format of date type columns
 |mm|Minutes with leading zero||
 |s|Seconds||
 |ss|Seconds with leading zero||
-|t|One-character time-marker (a / p)|Local|
-|tt|Multi-character time-marker (AM / PM)|Local|
+|t|12-hour clock period in 1 character (a / p)|In local language|
+|tt|12-hour clock period (AM / PM)|In local language|
 |(others)|The character itself||
 
 Example: dddd, d/M/yyyy h:mm:sstt  
 
-See [Formatted Date and Time Strings](https://msdn.microsoft.com/en-us/library/cc194815.aspx) for more details.

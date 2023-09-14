@@ -22,4 +22,6 @@ These options affect the appearance and behavior of file lists:
 * [Explorer browser](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Explorer-browser)
 
 This option is non-functional:
-* Show selection always
+* Show selection always  
+
+Note: The Default check box on [List](https://github.com/tablacus/TablacusExplorer/wiki/options-list) page will affect the scope which the above settings will be applied to.

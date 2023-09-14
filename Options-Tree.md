@@ -51,7 +51,9 @@ These options are probably non-functional:
 		* Refresh
 
 **Default**  
-Yes (Default) - Apply the above settings to ALL tabs  
-No - Apply the above settings to current tab only
+* Yes (Default) - Apply the settings on this page and [Tree Root]() page to ALL tabs.
+* No - Apply the settings on this page and [Tree Root]() page to current tab only, except:
+	* Enumeration
+		* Internet
 
 Related add-ons: [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview), [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)

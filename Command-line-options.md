@@ -10,9 +10,8 @@ TE64.EXE /select,_ItemPath_
 
 TE64.EXE "_Command_,_Options_" [...]
 
-_Command_ = Any entry in "Type" drop-down box<br>
+_Command_ = An entry in "[Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)" drop-down box  
 _Options_ = Relevant text in "Options" text box
 
-**Notes**
-* You can mix [1] and [3] together.
-* You can use any Windows environment variable and TE environment variable in command line.
+**Notes**  
+You can mix [1] and [3] together.

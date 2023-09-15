@@ -1,23 +1,14 @@
-These options affect the appearance and behavior of file lists:
-
-**General**  
-[Show all files](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Show-all-files)  
-[Show frames](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Show-frames)  
-
-**[View](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-View)**  
-
-**Size**  
-Unit and format of Size column  
-Advanced: 1n / 2n / 3n / 4n / 5n / 6n = KB / MB / GB / TB / PB / EB with n decimals  
-
-**[Date](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date)**  
-
-**Timeout**  
-Network timeout  
+These options affect the appearance and behavior of file lists:  
+* General
+	* [Show all files](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Show-all-files)  
+	* [Show frames](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Show-frames)  
+* [View](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-View)
+* [Size](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Size)
+* [Date](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date)
+* Timeout => Network timeout
 
 **Default**  
-* Yes (Default) - Apply the settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to ALL tabs.
-* No - Apply the settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to current tab only, except:
+* These application settings will always be applied disregarding Default check box:
 	* List
 		* View - Auto
 		* Size
@@ -30,3 +21,6 @@ Network timeout
 		* Auto arrange upon refresh
 		* Background color on sorted column
 		* Explorer browser
+* View mode will be applied only to current tab disregarding Default check box.
+* Yes (Default) - Apply other settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to ALL tabs.
+* No - Apply other settings on this page and [List Style](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style) page to current tab only.

@@ -1,0 +1,25 @@
+**Open**  
+Open a path in current tab. If there is more than one path, open the rest in new tabs.  
+
+**Open in new tab**  
+Open a path in a new tab and switch to the tab. If there is more than one path, repeat for each.  
+
+**Open in background**  
+Open a path in a new pending tab. If there is more than one path, repeat for each.  
+A pending tab defers data retrieval until you switch to it.  
+
+**Options**  
+Path(s), one line each.
+|Path|Example||
+|-|-|-|
+|Folder|C:\Windows||
+|ZIP/CAB file|D:\Download\te230712.zip|Open it as if it were a folder|
+|Network resource|\\\\Server\Share||
+|FTP server|ftp://192.168.1.2||
+|Local name of a system folder|Recycle Bin||
+|System folder ID|10|Recycle Bin|
+|GUID|::{031E4825-7B94-4DC3-B131-E946B44C8DD5}|Libraries|
+|Windows Search|search-ms:crumb=*.exe&crumb=location:C:%5CWindows|Search for *.exe in C:\Windows|
+|TE Query|history:|[History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history) add-on|
+
+You can use [environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) here.

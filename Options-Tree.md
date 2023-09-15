@@ -52,8 +52,7 @@ These options are probably non-functional:
 
 **Default**  
 * Yes (Default) - Apply the settings on this page and [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root) page to ALL tabs.
-* No - Apply the settings on this page and [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root) page to current tab only, except:
-	* Enumeration
-		* Internet
+* No - Apply the settings on this page and [Tree Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root) page to current tab only.
+* [Enumeration Internet] is an application setting and will always be applied.
 
 Related add-ons: [Tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/treeview), [Side tree view](https://github.com/tablacus/TablacusExplorerAddons/wiki/sidetreeview)

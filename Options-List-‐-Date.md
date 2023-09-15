@@ -24,4 +24,4 @@ Customize the format of date type columns
 |(others)|The character itself||
 
 Example: dddd, d/M/yyyy h:mm:sstt  
-![date](https://github.com/tablacus/TablacusExplorer/assets/34089121/6de46243-9971-4267-98cc-1eb79e4f445f)
+![date](https://github.com/tablacus/TablacusExplorer/assets/34089121/cdbd9ada-2097-4acd-bbf5-772b2c01454b)

@@ -24,4 +24,4 @@ These options affect the appearance and behavior of file lists:
 This option is non-functional:
 * Show selection always  
 
-Note: The options may be applied either to all tabs or to current tab only, depending on Default check box on [List](https://github.com/tablacus/TablacusExplorer/wiki/options-list) page.
+Note: The settings may be applied either to all tabs or to current tab only, depending on Default check box on [List](https://github.com/tablacus/TablacusExplorer/wiki/options-list) page.

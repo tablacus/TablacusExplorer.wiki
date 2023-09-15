@@ -20,4 +20,4 @@ Show the roots and their child nodes.
 
 See: [Root has expando](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tree-%E2%80%90-Root-has-expando)  
 
-Note: The Default check box on [Tree](https://github.com/tablacus/TablacusExplorer/wiki/options-tree) page will affect the scope which the above settings will be applied to.
+Note: The options may be applied either to all tabs or to current tab only, depending on Default check box on [Tree](https://github.com/tablacus/TablacusExplorer/wiki/options-tree) page.

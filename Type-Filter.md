@@ -20,4 +20,8 @@ Name filter either in a common format or in a regular expression.
 		* /^C/i - Match item name starting with C or c
 		* /tab/ - Match item name containing "tab"
 
+To clear name filter, enter `*`  
+
+You can use [environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) here.  
+
 Related add-ons: [Filter bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbar), [Filter button](https://github.com/tablacus/TablacusExplorerAddons/wiki/filterbutton)

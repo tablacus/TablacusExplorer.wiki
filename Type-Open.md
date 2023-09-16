@@ -15,7 +15,7 @@ Paths, one line each.
 |Folder|C:\Windows||
 |ZIP/CAB file|D:\Download\te230712.zip|Open it as if it were a folder|
 |Network resource|\\\\Server\Share||
-|FTP server|ftp://192.168.1.2||
+|FTP|ftp://192.168.1.2|**Caution: Problem with Multi process add-on**|
 |System folder (local name)|Recycle Bin||
 |System folder (number)|10|Recycle Bin|
 |System folder (GUID)|::{031E4825-7B94-4DC3-B131-E946B44C8DD5}|Libraries|

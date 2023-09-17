@@ -2,7 +2,7 @@
 **JavaScript**  
 
 Run a piece of JScript / JavaScript.  
-If you are using [WebView2](https://tablacus.github.io/tewv2.html) extension, JScript may not work. Use JavaScript instead.
+If you use [WebView2](https://tablacus.github.io/tewv2.html) extension, JScript may not work. Use JavaScript instead.
 
 **Options**  
 * script lines, or

@@ -1,5 +1,5 @@
 **Open**  
-Open a path in current tab. If there is more than one path, open the rest in new tabs.  
+Open a path in current tab. If there is more than one path, open the rest in new tabs and switch to the last one.  
 
 **Open in new tab**  
 Open a path in a new tab and switch to the tab. If there is more than one path, repeat for each.  
@@ -15,7 +15,7 @@ Paths, one line each.
 |Folder|C:\Windows||
 |ZIP/CAB file|D:\Download\te230712.zip|Open it as if it were a folder|
 |Network resource|\\\\Server\Share||
-|FTP|ftp://192.168.1.2|**Caution: Problem with Multi process add-on**|
+|FTP|ftp://192.168.1.2|**Caution: Data loss problem with [Multi process](https://github.com/tablacus/TablacusExplorerAddons/wiki/multiprocess) add-on**|
 |System folder (local name)|Recycle Bin||
 |System folder (number)|10|Recycle Bin|
 |System folder (GUID)|::{031E4825-7B94-4DC3-B131-E946B44C8DD5}|Libraries|

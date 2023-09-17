@@ -7,3 +7,5 @@ _Work in progress_
 * [Filter](https://github.com/tablacus/TablacusExplorer/wiki/Type-Filter)
 * [Exec](https://github.com/tablacus/TablacusExplorer/wiki/Type-Exec)
 * [RunAs](https://github.com/tablacus/TablacusExplorer/wiki/Type-RunAs)
+* [JScript / JavaScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-JScript)
+* [VBScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-VBScript)

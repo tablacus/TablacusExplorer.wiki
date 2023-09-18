@@ -19,7 +19,7 @@ Paths, one line each.
 |System folder (local name)|Recycle Bin||
 |System folder (number)|10|Recycle Bin|
 |System folder (GUID)|::{031E4825-7B94-4DC3-B131-E946B44C8DD5}|Libraries|
-|Windows Search|search-ms:crumb=*.log&crumb=location:C:%5CWindows|Search for *.log in C:\Windows|
+|Windows Search|search-ms:crumb=*.log&crumb=location:C:%5CWindows|Search C:\Windows for *.log|
 |TE Query|history:|[History](https://github.com/tablacus/TablacusExplorerAddons/wiki/history) add-on|
 
 You can use [environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) here.  

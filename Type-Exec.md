@@ -10,6 +10,3 @@ Run one or more command lines.
 |Open a URL by its associated program|https://tablacus.github.io/explorer_en.html|
 
 You can use [environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) here.
-
-**[Tool bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/toolbar) / [Link bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/linkbar) / [Horizontal Favorites bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/favbar) / [Favorites bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/favoritesbar) add-on**  
-You can add an entry of Type Exec to Tool bar / Link bar / Favorites, and use it as a destination of drag-and-drop (run a program with dropped items). Options should be one line and contains %selected%.

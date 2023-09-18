@@ -22,7 +22,7 @@ You can use Windows and TE environment variables in:
 |%PrevPane%|Path of current tab on previous pane (in quotes if needed)|"C:\Program Files"|
 |%Other%|Path of current tab on next pane (in quotes if needed)|"C:\Program Files (x86)"|
 
-### [X-Finder Addon](https://github.com/tablacus/TablacusExplorerAddons/tree/master/xfinder) is installed
+### Provided by [X-Finder](https://github.com/tablacus/TablacusExplorerAddons/wiki/xfinder) add-on
 
 | Environment variables | Description |
 |---|---|
@@ -37,6 +37,6 @@ You can use Windows and TE environment variables in:
 | %Attrib% | Attributes of currently focused item |
 | %TabName% | Current tab name |
 | %TabColor% | Current tab color |
-| %DateTime:[date time format](https://msdn.microsoft.com/en-us/library/cc194815.aspx?f=255&MSPPError=-2147217396)% (%DateTime:yyyyMMddHHmmss%) | Date time string of now |
-| %TimeStamp:[date time format](https://msdn.microsoft.com/en-us/library/cc194815.aspx?f=255&MSPPError=-2147217396)% (%TimeStamp:yyyyMMddHHmmss%)| Date time currently focused item |
+| %DateTime:[date time format](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date)% (%DateTime:yyyyMMddHHmmss%) | Date time string of now |
+| %TimeStamp:[date time format](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date)% (%TimeStamp:yyyyMMddHHmmss%)| Date time currently focused item |
 | %inputdata% | For external command "Input:" and "ChooseFolder:" |

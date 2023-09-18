@@ -4,10 +4,10 @@ Let you choose a language file.
 "Get Language file" button: Choose a language file on TE web site.  
 
 **Left bar Width / Right bar Width**  
-Width of Left bar / Right bar (Add-ons > Options > Position)  
+Width of Left bar / Right bar (Add-ons > Options > Position) when it is visible
 
 **Tool bar icon / Internal Tool bar icon**  
-Default icon size on all bars (Add-ons > Options > Position)  
+Default icon size on all bars (Add-ons > Options > Position)
 
 **Menus**  
 [Include hidden items](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-%E2%80%90-Include-hidden-items)  

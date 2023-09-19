@@ -5,22 +5,22 @@ You can use Windows and TE environment variables in:
 * Options > List > Filter ([permanent filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter))
 * Options > Tabs - New tab
 
-|TE environment variable|Description|Example|
-|-|-|-|
-|%Current%|Path of current tab (in quotes if needed)|"C:\Program Files"|
-|%Selected%|Paths of selected items in current file list in one line (in quotes if needed) when the focus is on a file list, OR|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
-||Path of selected tree node (in quotes if needed) when the focus is on a folder tree|"C:\Program Files (x86)"|
-|%TreeSelected%|Path of selected tree node (in quotes if needed)|"C:\Program Files (x86)"|
-|%MenuSelected%|Path of selected item on a "folder menu" (in quotes if needed)|"C:\Windows\Downloaded Program Files"|
-|%Installed%|Drive on which TE is installed|C:|
-|%TE_Config%|Path of TE config folder (not in quotes)|C:\Portable Apps\te230712\config|
+|TE environment variable|Description|In quotes if needed|Example|
+|-|-|-|-|
+|%Current%|Path of current tab|Yes|"C:\Program Files"|
+|%Selected%|Paths of selected items in current file list (in one line [§](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Process-selected-items-in-view-sequence)) when the focus is on a file list, OR|Yes|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
+||Path of selected tree node when the focus is on a folder tree|Yes|"C:\Program Files (x86)"|
+|%TreeSelected%|Path of selected tree node|Yes|"C:\Program Files (x86)"|
+|%MenuSelected%|Path of selected item on a "folder menu"|Yes|"C:\Windows\Downloaded Program Files"|
+|%Installed%|Drive on which TE is installed||C:|
+|%TE_Config%|Path of TE config folder|NO|C:\Portable Apps\te230712\config|
 
 ### Provided by Switch to previous pane / [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane) add-on
 
-|TE environment variable|Description|Example|
-|-|-|-|
-|%PrevPane%|Path of current tab on previous pane (in quotes if needed)|"C:\Program Files"|
-|%Other%|Path of current tab on next pane (in quotes if needed)|"C:\Program Files (x86)"|
+|TE environment variable|Description|In quotes if needed|Example|
+|-|-|-|-|
+|%PrevPane%|Path of current tab on previous pane|Yes|"C:\Program Files"|
+|%Other%|Path of current tab on next pane|Yes|"C:\Program Files (x86)"|
 
 ### Provided by [X-Finder](https://github.com/tablacus/TablacusExplorerAddons/wiki/xfinder) add-on
 

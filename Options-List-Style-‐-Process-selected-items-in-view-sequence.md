@@ -1,9 +1,9 @@
-Process selected items in sequence, while they are specified through:
-* "Selected items" in "Type" drop-down box, or
-* %selected% environment variable
+Process selected items in sequence when they are specified through:
+* [Type Selected items](https://github.com/tablacus/TablacusExplorer/wiki/Type-Selected-items), or
+* %Selected% [environment variable](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 
 ***
-Example - Run this BAT from TE to show the paths of selected items one line each
+Example - Run this BAT from TE to display the paths of selected items, one line each.
 ```
 @echo off
 :LOOP

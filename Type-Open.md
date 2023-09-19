@@ -1,6 +1,6 @@
 **Open**  
 Open a path in current tab. If there is more than one path, open the rest in new tabs and switch to the last one.  
-If you keep Ctrl key pressed when you invoke a Type Open (e.g. by custom hot key Ctrl+Q), TE will do it as "Open in new tab".
+If you keep Ctrl key pressed when you invoke a Type Open, TE will do it as "Open in new tab".
 
 **Open in new tab**  
 Open a path in a new tab and switch to the tab. If there is more than one path, repeat for each.  

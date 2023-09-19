@@ -9,3 +9,4 @@ _Work in progress_
 * [RunAs](https://github.com/tablacus/TablacusExplorer/wiki/Type-RunAs)
 * [JScript / JavaScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-JScript)
 * [VBScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-VBScript)
+* [Selected items](https://github.com/tablacus/TablacusExplorer/wiki/Type-Selected-items)

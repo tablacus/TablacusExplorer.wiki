@@ -8,12 +8,12 @@ You can use Windows and TE environment variables in:
 |TE environment variable|Description|In quotes if needed|Example|
 |-|-|-|-|
 |%Current%|Path of current tab|Yes|"C:\Program Files"|
-|%Selected%|Paths of selected items in current file list (in one line [§](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Process-selected-items-in-view-sequence)) when the focus is on a file list, OR|Yes|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
+|%Selected%|Paths of selected items in current file list (in one line [§](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Process-selected-items-in-view-sequence)), OR|Yes|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
 ||Path of selected tree node when the focus is on a folder tree|Yes|"C:\Program Files (x86)"|
 |%TreeSelected%|Path of selected tree node|Yes|"C:\Program Files (x86)"|
 |%MenuSelected%|Path of selected item on a "folder menu"|Yes|"C:\Windows\Downloaded Program Files"|
-|%Installed%|Drive on which TE is installed||C:|
-|%TE_Config%|Path of TE config folder|NO|C:\Portable Apps\te230712\config|
+|%Installed%|Drive on which TE is installed||D:|
+|%TE_Config%|Path of TE config folder|NO|D:\Apps\Tablacus Explorer\config|
 
 ### Provided by Switch to previous pane / [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane) add-on
 

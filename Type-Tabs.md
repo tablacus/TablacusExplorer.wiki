@@ -46,5 +46,7 @@ Open current tab in Windows Explorer. Current folder view will NOT be carried fo
 
 ### number
 Switch to a tab by specifying its related position:
-* 0 and up: From left to right, 0 = first, 1 = second, etc.
-* -1 and down: From right to left, -1 = last, -2 = second last, etc.
+* 0 and up: 0 = first, 1 = second, etc.
+* -1 and down: -1 = last, -2 = second last, etc.
+
+Related add-on: [Select tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/selecttab).

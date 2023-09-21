@@ -2,8 +2,10 @@ Process selected items in sequence when they are specified through:
 * [Type Selected items](https://github.com/tablacus/TablacusExplorer/wiki/Type-Selected-items), or
 * %Selected% [environment variable](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 
-***
-Example - Run this BAT from TE to display the paths of selected items, one line each.
+Example  
+![run bat](https://github.com/tablacus/TablacusExplorer/assets/34089121/fbd9a9a1-77a9-4af9-bba6-badb3e572fa8)
+
+**echoparms.bat**
 ```
 @echo off
 :LOOP

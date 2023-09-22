@@ -1,12 +1,12 @@
 Miscellaneous TE commands.
 
 ### New folder / New file
-Create a new folder / file (of size 0) with a dialog box in which you can enter either one:
+Create a new folder/file. With a dialog box, you can enter:
 * a name
 * a relative path
 * a full path
 
-Any missing mediate folder along the relative/absolute path will also be created.
+Any missing intermediate folder along the relative/full path will also be created.
 
 ### Copy full path
 Copy certain paths to Windows Clipboard depending on where the focus is. The paths will be in quotes if needed.  
@@ -18,7 +18,7 @@ Copy certain paths to Windows Clipboard depending on where the focus is. The pat
 
 ### Run dialog
 Show Windows "Run" dialog box.  
-If you enter a folder path, the folder will be opened in a new tab. Press Ctrl+Enter to open it in Windows Explorer.  
+If you enter a folder path, the folder will be opened in a new tab. Press Ctrl+Enter to open it in Windows Explorer instead.  
 Related add-on: [Run](https://github.com/tablacus/TablacusExplorerAddons/wiki/run)
 
 ### Search
@@ -26,7 +26,7 @@ Do Windows Search on current folder. You can enter the criteria through a dialog
 Related add-on: [Search bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/searchbar)
 
 ### Add to favorites
-Add current tab to Favorites. You will enter its name through a dialog box.  
+Add current tab to Favorites. You can name the item through a dialog box.  
 Related add-on: [Add to favorites](https://github.com/tablacus/TablacusExplorerAddons/wiki/addfavorites)
 
 ### Reload customize

@@ -10,3 +10,6 @@ _Work in progress_
 * [JScript / JavaScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-JScript)
 * [VBScript](https://github.com/tablacus/TablacusExplorer/wiki/Type-VBScript)
 * [Selected items](https://github.com/tablacus/TablacusExplorer/wiki/Type-Selected-items)
+* [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/Type-Tabs)
+* [Edit / View / Context / Background](https://github.com/tablacus/TablacusExplorer/wiki/Type-Edit)
+* [Tools](https://github.com/tablacus/TablacusExplorer/wiki/Type-Tools)

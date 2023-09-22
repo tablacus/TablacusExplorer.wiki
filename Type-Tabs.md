@@ -6,8 +6,8 @@ Close specific tabs on current pane. Related add-on: [Tab position](https://gith
 When all tabs are closed on a pane, TE will automatically add an "about:blank" home tab. See "Blank page" add-on.  
 
 ### New tab
-Create a new tab with path:
-* [Options > Tabs](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tabs) (New tab) if specified, OR
+Open a new tab with the path of:
+* "New tab" in [Options > Tabs](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tabs) if specified, OR
 * Current tab, OR
 * Desktop (if current tab is FTP or TE Query)
 
@@ -22,7 +22,7 @@ Related add-ons: Lock only disables "Close tab" / Protect tabs.
 Switch to previous/next tab.
 
 ### Up
-Go one level up the folder tree.  
+Go one level up in folder tree.  
 If you keep Ctrl key pressed when you invoke this operation, TE will open the target path in a new tab.  
 Related add-on: [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up).
 
@@ -45,8 +45,8 @@ Incorrectly the same as "Show frames".
 Open current tab in Windows Explorer. Current folder view will NOT be carried forward.
 
 ### number
-Switch to a tab by specifying its relative position on current pane:
-* from left to right: 0 and up, 0 = first, 1 = second, etc.
-* from right to left: -1 and down, -1 = last, -2 = second last, etc.
+Switch to a tab by specifying its relative position on current pane
+* from left to right: 0 and above, 0 = first, 1 = second, etc.
+* from right to left: -1 and below, -1 = last, -2 = second last, etc.
 
 Related add-on: [Select tab](https://github.com/tablacus/TablacusExplorerAddons/wiki/selecttab).

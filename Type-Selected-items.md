@@ -1,13 +1,14 @@
-Do something with selected items according to Options.
+Do something with selected items according to Options.  
+Selection may be in a file list or in a folder tree, depending on where the focus is.
 
-## Browse button
+### Browse button
 **Open with**  
 Let you choose a program.
 
 **Send to**  
 Let you choose a program from your Windows "Send to" context menu.
 
-## Options
+### Options
 **Program**  
 Run the program with selected items. TE will append the paths of selected items to the command line behind the scene.
 

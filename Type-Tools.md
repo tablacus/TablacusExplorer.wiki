@@ -1,12 +1,12 @@
 Miscellaneous TE commands.
 
 ### New folder / New file
-Create a new folder/file. With a dialog box, you can enter:
+Create a folder/file. With a dialog box, you can enter:
 * a name
 * a relative path
 * a full path
 
-Any missing intermediate folder along the relative/full path will also be created.
+Any missing folder along the relative/full path will also be created.
 
 ### Copy full path
 Copy certain paths to Windows Clipboard depending on where the focus is. The paths will be in quotes if needed.  
@@ -34,7 +34,7 @@ Reload TE settings.
 Related add-on: [Restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/restart)
 
 ### Load layout / Save layout
-Load/save workspace (tabs, panes and tab groups) from/to a TE Layout XML file. You will choose the file from a dialog box.  
+Load/save a layout (tabs, panes and tab groups) from/to a TE Layout XML file. You will choose the file from a dialog box.  
 Related add-on: [Layout](https://github.com/tablacus/TablacusExplorerAddons/wiki/layout) / [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
 
 ### Close application

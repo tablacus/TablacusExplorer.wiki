@@ -8,21 +8,21 @@ Simulate keystrokes on TE window.
 |Break|{Break}|
 |Caps Lock|{CapsLock}|
 |Del or Delete|{Del} or {Delete}|
-|Down Arrow|{Down}|
+|Down Arrow ↓|{Down}|
 |End|{End}|
 |Enter|{Enter} or ~|
 |Esc|{Esc}|
 |Help|{Help}|
 |Home|{Home}|
 |Ins or Insert|{Ins} or {Insert}|
-|Left Arrow|{Left}|
+|Left Arrow ←|{Left}|
 |Num Lock|{NumLock}|
 |Page Down|{PgDn}|
 |Page Up|{PgUp}|
-|Right Arrow|{Right}|
+|Right Arrow →|{Right}|
 |Scroll Lock|{ScrollLock}|
 |Tab|{Tab}|
-|Up Arrow|{Up}|
+|Up Arrow ↑|{Up}|
 |F1 to F16|{F1} to {F16}|
 |^ + % ~ ( ) [ ] { }|{^} {+} {%} {~} {(} {)} {[} {]} {{} {}}|
 
@@ -36,7 +36,7 @@ Simulate keystrokes on TE window.
 
 * When a letter is used together with a modifier key, it should be lowercase.
 * If several keys share the same modifier key, you can enclose the keys in `()`.
-* You can specify repeating keys in the form `{`Key Number`}`.
+* You can specify repeating keys in the form {Key Number}.
 * Examples:
 
 |Key codes in Options|Resulting keystrokes|
@@ -47,6 +47,6 @@ Simulate keystrokes on TE window.
 |`^{Left 4}`|Ctrl+Left Arrow 4 times|
 |`^(cv)`|Ctrl+C then Ctrl+V|
 
-* Type Key does not work for "Edit" of [Key]() add-on. Use this instead:
+* Type Key does not work for "Edit" of [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on. Use this instead:
 	* Type: JScript / JavaScript
 	* Options: wsh.SendKeys("`key codes`");

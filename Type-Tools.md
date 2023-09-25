@@ -34,7 +34,7 @@ Reload TE settings.
 Related add-on: [Restart](https://github.com/tablacus/TablacusExplorerAddons/wiki/restart)
 
 ### Load layout / Save layout
-Load/save a layout (tabs, panes and tab groups) from/to a TE Layout XML file. You will choose the file from a dialog box.  
+Load a layout / save current layout (tabs, panes and tab groups) from/to a TE Layout XML file. You will choose the file from a dialog box.  
 Related add-on: [Layout](https://github.com/tablacus/TablacusExplorerAddons/wiki/layout) / [Tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)
 
 ### Close application

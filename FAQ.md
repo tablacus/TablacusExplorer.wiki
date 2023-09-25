@@ -4,6 +4,26 @@ Uncheck "File Explorer Options" in "Tools > Options > List > Style".
 
 ![feo](https://user-images.githubusercontent.com/23098362/148753082-b8745709-9ad9-42d9-80b5-4b54edffafe4.png))
 
+# How to add horizontal space between tool bar buttons?
+**Answer:** 
+Use [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on and enter this:
+```
+.button, .button1 {
+	padding: 1px 3px;
+}
+
+.hoverbutton, .activebutton {
+	padding: 0 2px;
+}
+```
+This will add 2 pixels at the left and right of each button.
+
+**Before**  
+![0](https://github.com/tablacus/TablacusExplorer/assets/34089121/4cf19349-3041-4893-800c-253a9b53b584)
+
+**After**  
+![1](https://github.com/tablacus/TablacusExplorer/assets/34089121/d83f0da5-da23-4558-ba2f-80ab76b641c5)
+
 # How can I change Tablacus' application icon?
 **Answer:** 
 Use "Application Icon" add-on to change TE icon to something else.

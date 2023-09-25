@@ -1,3 +1,9 @@
+# After I refresh Downloads folder on Windows 10, it reverts to "Group by date".
+**Answer:** 
+Uncheck "File Explorer Options" in "Tools > Options > List > Style".
+
+![feo](https://user-images.githubusercontent.com/23098362/148753082-b8745709-9ad9-42d9-80b5-4b54edffafe4.png))
+
 # How can I change Tablacus' application icon?
 **Answer:** 
 Use "Application Icon" add-on to change TE icon to something else.

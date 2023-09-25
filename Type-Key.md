@@ -7,14 +7,14 @@ Simulate keystrokes on TE window.
 |Backspace|{Backspace}, {BS} or {BKSP}|
 |Break|{Break}|
 |Caps Lock|{CapsLock}|
-|Del or Delete|{Delete} or {Del}|
+|Del or Delete|{Del} or {Delete}|
 |Down Arrow|{Down}|
 |End|{End}|
 |Enter|{Enter} or ~|
 |Esc|{Esc}|
 |Help|{Help}|
 |Home|{Home}|
-|Ins or Insert|{Insert} or {Ins}|
+|Ins or Insert|{Ins} or {Insert}|
 |Left Arrow|{Left}|
 |Num Lock|{NumLock}|
 |Page Down|{PgDn}|

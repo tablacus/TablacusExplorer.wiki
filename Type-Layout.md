@@ -1,4 +1,4 @@
-A layout includes tabs, panes and [tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups).
+A layout includes all workspaces (tabs, panes and [tab groups](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabgroups)).
 
 **Load layout**  
 Load a layout from a TE layout XML file specified in Options. The current layout will be wiped out without any confirmation.

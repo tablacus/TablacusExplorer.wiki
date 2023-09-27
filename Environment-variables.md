@@ -15,6 +15,8 @@ You can use Windows and TE environment variables in:
 |%Installed%|Drive on which TE is installed||D:|
 |%TE_Config%|Path of TE config folder|NO|D:\Apps\Tablacus Explorer\config|
 
+Environment variable names are not case-sensitive.
+
 ### Provided by Switch to previous pane / [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane) add-on
 
 |TE environment variable|Description|In quotes if needed|Example|

@@ -9,7 +9,8 @@ You can use Windows and TE environment variables in:
 |-|-|-|-|
 |%Current%|Path of current tab|Yes|"C:\Program Files"|
 |%Selected%|Paths of selected items in current file list (in one line [§](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Process-selected-items-in-view-sequence)), OR|Yes|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
-||Path of selected tree node when the focus is on a folder tree|Yes|"C:\Program Files (x86)"|
+||Path of selected tree node when the focus is on a folder tree, OR|Yes|"C:\Program Files (x86)"|
+||Path of right-clicked item on a "folder menu"|Yes|"C:\Windows\Downloaded Program Files"|
 |%TreeSelected%|Path of selected tree node|Yes|"C:\Program Files (x86)"|
 |%MenuSelected%|Path of selected item on a "folder menu"|Yes|"C:\Windows\Downloaded Program Files"|
 |%Installed%|Drive on which TE is installed||D:|

@@ -19,6 +19,7 @@ Simulate keystrokes on TE window.
 |Num Lock|{NumLock}|
 |Page Down|{PgDn}|
 |Page Up|{PgUp}|
+|Print Screen|{PrtSc}|
 |Right Arrow →|{Right}|
 |Scroll Lock|{ScrollLock}|
 |Tab|{Tab}|
@@ -47,6 +48,7 @@ Simulate keystrokes on TE window.
 |`^{Left 4}`|Ctrl+Left Arrow 4 times|
 |`^(cv)`|Ctrl+C then Ctrl+V|
 
+* "Print Screen" {PrtSc} cannot capture anything. However any specified modifier key will still be simulated.
 * Type Key does not work for "Edit" of [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on. Use this instead:
 	* Type: JScript / JavaScript
 	* Options: wsh.SendKeys("`key codes`");

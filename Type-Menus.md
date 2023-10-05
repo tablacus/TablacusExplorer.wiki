@@ -1,5 +1,7 @@
 * Build a menu or a sub-menu.
-* Add a separator line between 2 items on a menu or a tool bar.
+* Add a separator line between two items on a menu or a tool bar.
+* Build a multi-column menu.
+* Build a multi-row tool bar.
 
 ### Options
 
@@ -16,31 +18,36 @@ Column/row break without any separator.
 **BarBreak**  
 Column/row break with a separator line.
 
-### Example - Menu
-![01](https://github.com/tablacus/TablacusExplorer/assets/34089121/6e0c7f43-caee-476f-9af0-7f060521f239)
-![02](https://github.com/tablacus/TablacusExplorer/assets/34089121/3cb00c23-a06b-4884-be5a-ea704769d28c)
-![03](https://github.com/tablacus/TablacusExplorer/assets/34089121/66dc1722-b517-48db-a826-d77a21e0b539)
-![04](https://github.com/tablacus/TablacusExplorer/assets/34089121/70cec4b0-2701-4154-9ab2-cce5f105be5a)
-![05](https://github.com/tablacus/TablacusExplorer/assets/34089121/39a13f5b-d4d5-4c10-9ad2-c188314c8486)
-![06](https://github.com/tablacus/TablacusExplorer/assets/34089121/a20c4ebf-a068-467e-8c9f-c48027a2f3eb)
-![07](https://github.com/tablacus/TablacusExplorer/assets/34089121/d7e02aeb-b068-47a4-a46e-13ead8b65621)
-![08](https://github.com/tablacus/TablacusExplorer/assets/34089121/559041bb-72c7-4802-85f9-f4c424bae7e6)
-![09](https://github.com/tablacus/TablacusExplorer/assets/34089121/30bda69e-6de4-42d6-9d68-3de7eadef7a1)
-![10](https://github.com/tablacus/TablacusExplorer/assets/34089121/e34e21a9-2c4e-4fcb-a6e7-0fccf732799c)
-![11](https://github.com/tablacus/TablacusExplorer/assets/34089121/6581ad49-b4db-4470-8745-0ff18c5fffe8)
-
-### Example - Tool bar
-![01](https://github.com/tablacus/TablacusExplorer/assets/34089121/9c7dfba3-4295-4202-8717-8898bf7635d7)
-![02](https://github.com/tablacus/TablacusExplorer/assets/34089121/09a1063e-9aac-4f88-8a8c-63a7d744d313)
-![03](https://github.com/tablacus/TablacusExplorer/assets/34089121/cc4db3d8-c1d2-47cb-aac0-5899157621dd)
-![04](https://github.com/tablacus/TablacusExplorer/assets/34089121/343f2d9c-38b6-4a42-84ec-4e9560600224)
-![05](https://github.com/tablacus/TablacusExplorer/assets/34089121/2f50db77-2eaa-4dbf-8c9c-d10e313432c3)
-![06](https://github.com/tablacus/TablacusExplorer/assets/34089121/f8778929-1f83-4d23-871a-6d9fa4457dd5)
-![07](https://github.com/tablacus/TablacusExplorer/assets/34089121/deea9d9c-dd71-4028-a562-db37ec93ea07)
-![08](https://github.com/tablacus/TablacusExplorer/assets/34089121/89212090-4a7d-423d-a942-8a67fbea4f18)
-![09](https://github.com/tablacus/TablacusExplorer/assets/34089121/3cc39630-1d41-4a17-8775-6f8e9b0977ab)
-![10](https://github.com/tablacus/TablacusExplorer/assets/34089121/8e2e918c-f6c3-4ae8-867a-48898bbb67ec)
-![11](https://github.com/tablacus/TablacusExplorer/assets/34089121/e282fbf8-a6c2-410d-b4f5-1056f0449812)
-![12](https://github.com/tablacus/TablacusExplorer/assets/34089121/4e8b01c5-7710-4180-9332-3264e2f13fb7)
-
+See: [Options General - Icon](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-%E2%80%90-Icon)  
 Related add-on: [Folder list menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/folderlistmenu)
+
+### Example - Menus and separators
+![01](https://github.com/tablacus/TablacusExplorer/assets/34089121/ae8f92aa-2947-411e-b5a9-660bec1e784f)
+![02](https://github.com/tablacus/TablacusExplorer/assets/34089121/409116a4-2ea2-40b7-8ff5-19b8bec45d88)
+![03](https://github.com/tablacus/TablacusExplorer/assets/34089121/60fff902-919d-4ad0-9604-1eee81a3f6e5)
+![04](https://github.com/tablacus/TablacusExplorer/assets/34089121/47b55acb-ab3b-4c05-82d8-aae277733172)
+![05](https://github.com/tablacus/TablacusExplorer/assets/34089121/bc1eed95-5637-43d3-9f36-cb56f394fa05)
+![06](https://github.com/tablacus/TablacusExplorer/assets/34089121/5c9a81e2-da76-434f-a0c0-093a9773f2bb)
+![07](https://github.com/tablacus/TablacusExplorer/assets/34089121/094fe2e5-a339-4db2-8528-f8612a5f5d00)
+![08](https://github.com/tablacus/TablacusExplorer/assets/34089121/f5802168-5710-405c-a2a1-9ebb5ad62f82)
+![09](https://github.com/tablacus/TablacusExplorer/assets/34089121/afcb3948-c7b4-4ec1-841f-4a09a7ea01d6)
+![10](https://github.com/tablacus/TablacusExplorer/assets/34089121/b30a422b-3bca-4da7-b572-02bffdbd98df)
+![11](https://github.com/tablacus/TablacusExplorer/assets/34089121/4a258e71-8c1c-4441-9a71-b879db3f1914)
+
+### Example - Multi-column menu
+![01](https://github.com/tablacus/TablacusExplorer/assets/34089121/a944aca4-a17e-4630-adf9-a695e5b47b94)
+![02](https://github.com/tablacus/TablacusExplorer/assets/34089121/ec5d57f9-893c-48c8-952c-5bdb91afc1a7)
+![03](https://github.com/tablacus/TablacusExplorer/assets/34089121/ddda1ae6-e6da-4dd1-9bae-eaac9c327eee)
+![04](https://github.com/tablacus/TablacusExplorer/assets/34089121/96e85563-dba9-4ca4-82d5-5761ffd25b1f)
+![05](https://github.com/tablacus/TablacusExplorer/assets/34089121/dcb82282-99cf-4da7-86c8-c5b0e1700bcf)
+![06](https://github.com/tablacus/TablacusExplorer/assets/34089121/91578afb-04cc-423a-ab54-e423cc9e32ba)
+
+### Example - Multi-row tool bar
+![01](https://github.com/tablacus/TablacusExplorer/assets/34089121/71905b5b-f00a-4285-a878-a5d028c8edbb)
+![02](https://github.com/tablacus/TablacusExplorer/assets/34089121/91253a4c-dcde-4bf4-9ad4-18728264089a)
+![03](https://github.com/tablacus/TablacusExplorer/assets/34089121/ee1393f7-3032-49d1-8e26-cf50110b87c3)
+![04](https://github.com/tablacus/TablacusExplorer/assets/34089121/eaf5da5f-b158-445a-a34d-b928b5448d0c)
+![05](https://github.com/tablacus/TablacusExplorer/assets/34089121/85b9043e-1f00-460f-8df5-7cde32b62d6f)
+![06](https://github.com/tablacus/TablacusExplorer/assets/34089121/83e467aa-009e-4612-9554-d21ccd6d866f)
+![07](https://github.com/tablacus/TablacusExplorer/assets/34089121/aed542a2-5a6e-410a-8d86-24cab7289a13)
+![08](https://github.com/tablacus/TablacusExplorer/assets/34089121/10784d37-8ab5-4948-a1a0-8ed26eba49ee)

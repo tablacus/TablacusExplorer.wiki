@@ -1,7 +1,6 @@
 Click mouse middle button
-* on an item for single selection
-* on file list background to deselect all items
+* on file list background to deselect all items.
+* on an item in a file list for single selection (under a "Double-click to open an item" environment).
 
-You must have
-* enabled "Double-click to open an item" (in "Windows Control Panel > Folder Options"), and
-* removed record "3" of "List" and "List(Background)" in [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) add-on
+Note:  
+Default records "3" in [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) add-on will also be invoked when you do the above. If you are confused, either opt out "Select by middle button" or remove the records.

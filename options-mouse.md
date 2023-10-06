@@ -1,1 +1,0 @@
-![options mouse](https://github.com/tablacus/TablacusExplorer/wiki/image/options/mouse.png)

@@ -15,6 +15,7 @@ You can use Windows and TE environment variables in:
 |%MenuSelected%|Path of selected item on a "folder menu" ([Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on > "Menus" only)|Yes|"C:\Windows\Downloaded Program Files"|
 |%Installed%|Drive on which TE is installed||D:|
 |%TE_Config%|Path of TE config folder|NO|D:\Apps\Tablacus Explorer\config|
+|%AddonStatus:`AddonID`%|Status of the add-on: `on` or `off`|||
 
 Environment variable names are not case-sensitive.
 

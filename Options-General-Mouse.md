@@ -3,7 +3,7 @@ Let you choose what to do when you move your mouse with middle/right button pres
 
 |Gestures|Move with middle button pressed|Move with right button pressed|Move with right button pressed on an item in file list or folder tree||
 |-|-|-|-|-|
-|None|No action|Range select + Right-click|Right button drag-and-drop|(like Windows Explorer|
+|None|No action|Range select + Right-click|Right button drag-and-drop|(like Windows Explorer)|
 |Wheel|Middle button gesture|Range select + Right-click|Right button drag-and-drop||
 |Normal|Middle button gesture|Right button gesture|Right button drag-and-drop|(default)|
 |Priority|Middle button gesture|Right button gesture|Right button gesture||

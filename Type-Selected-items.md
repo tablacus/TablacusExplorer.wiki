@@ -20,7 +20,7 @@ If any items cannot be opened, TE will process them in the "Exec" way below.
 |Selected item|Action|
 |-|-|
 |Program|Run the program|
-|File|Open the file by its associated program|
+|File|Open the file with its associated program|
 |Folder|Open the folder ([Type Open](https://github.com/tablacus/TablacusExplorer/wiki/Type-Open))|
 
 If you select multiple items, they must be the same type.

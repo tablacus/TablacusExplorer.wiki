@@ -1,9 +1,13 @@
 You can use Windows and TE environment variables in:
 * Address bar
-* Options > Add-ons > Options - Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
-* Options > Menus - Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
+* Options > Add-ons > Options -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
+* Options > Menus -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
 * Options > List > Filter ([permanent filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter))
-* Options > Tabs - New tab
+* Options > Tabs -- New tab
+
+Environment variable names are not case-sensitive.
+
+### Provided by TE
 
 |TE environment variable|Description|In quotes if needed|Example|
 |-|-|-|-|
@@ -16,8 +20,6 @@ You can use Windows and TE environment variables in:
 |%Installed%|Drive on which TE is installed||D:|
 |%TE_Config%|Path of TE config folder|NO|D:\Apps\Tablacus Explorer\config|
 |%AddonStatus:`AddonID`%|Status of the add-on: `on` or `off`|||
-
-Environment variable names are not case-sensitive.
 
 ### Provided by Switch to previous pane / [Switch to next pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/switchpane) add-on
 

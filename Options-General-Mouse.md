@@ -1,5 +1,5 @@
 ### Gestures
-Let you choose what to do when you move your mouse with middle/right button pressed. This will affect [gesture](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) 3/2 U/D/L/R only.  
+Let you choose what to do when you move your mouse with middle/right button pressed. This will affect [gesture](https://github.com/tablacus/TablacusExplorer/wiki/customize-basic#mouse-gesture) 3/2 U/D/L/R only.  
 
 |Gestures|Move with middle button pressed|Move with right button pressed|Move with right button pressed on an item in file list or folder tree||
 |-|-|-|-|-|

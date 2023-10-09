@@ -49,7 +49,7 @@ You can specify ".folder" to [filter](https://github.com/tablacus/TablacusExplor
 |Context|Always show|Show the item only if the path of the first selected item matches filter.|
 |Background|Always show|Show the item only if the path of current tab matches filter.|
 |File / Edit / View / Favorites / Tools / Help / Systray|Always show|Show the item only if:<br>* the path of the first selected item matches filter; OR<br>* the path of current tab matches filter (if there is no selection).|
-|Tabs|Always show|Show the item only if the path of the tab matches filter; AND<br>Hide this item for tab background.|
+|Tabs|Always show|Show the item only if the path of the tab matches filter; AND<br>Hide the item for tab background.|
 |System|Always show|Always hide|
 
 **Type and Options**  

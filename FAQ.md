@@ -1,6 +1,6 @@
 # After I refresh Downloads folder on Windows 10, it unexpectedly reverts to "Group by date".
 **Answer:** 
-Uncheck "File Explorer Options" in "Tools > Options > List > Style".
+Uncheck "[File Explorer Options](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-File-Explorer-Options)" in "Tools > Options > List > Style".
 
 ![feo](https://user-images.githubusercontent.com/23098362/148753082-b8745709-9ad9-42d9-80b5-4b54edffafe4.png))
 
@@ -36,7 +36,7 @@ If your name column looks like this:
 (no alternating background color aka. "stripes")
 
 **Answer:** 
-Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sorted column.
+Uncheck Tools -> Options -> List -> Style -> Advanced -> [Background color on sorted column](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Background-color-on-sorted-column).
 
 ![](https://user-images.githubusercontent.com/5156977/148947149-c3f9fed7-871f-4d45-ba60-fcfb194255d4.png)
 
@@ -58,5 +58,5 @@ You have to install the [Tab position](https://github.com/tablacus/TablacusExplo
 
 ![](https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png)
 
-To choose the path of the new tab go to Tools --> Options --> Tabs --> Browse.
+To choose the path of the new tab go to Tools --> Options --> [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tabs) --> Browse.
 From "Browse" you choose the folder that will open in the "New tab".

@@ -7,13 +7,13 @@
 
 |Menu|How to invoke the menu|Base menu|"Base"|
 |-|-|-|-|
-|Context|Right-click selection in a file list.|Context menu of selection in a file list predefined by Windows Explorer, with some removals.|Context|
-|Background|Right-click background of a file list.|Context menu of folder predefined by Windows Explorer, with some removals.|Background|
+|Context|Right-click selection in a file list.|Context menu of selection in a file list predefined by Windows Explorer, with some items removed.|Context|
+|Background|Right-click background of a file list.|Context menu of folder predefined by Windows Explorer, with some items removed.|Background|
 |Tabs|Right-click a tab or tab background.|None.|Normal|
-|Tree|Right-click selected folder tree node.|Context menu of tree node predefined by Windows Explorer, with some additions and removals.|Context|
-|File|Choose "File" from menu bar.|Context menu of selection in a file list predefined by Windows Explorer, with some removals; OR<br>Context menu of folder predefined by Windows Explorer, with some removals (when there is no selection).|File|
+|Tree|Right-click selected folder tree node.|Context menu of tree node predefined by Windows Explorer, with some items added and removed.|Context|
+|File|Choose "File" from menu bar.|Context menu of selection in a file list predefined by Windows Explorer, with some items removed; OR<br>Context menu of folder predefined by Windows Explorer, with some items removed (when there is no selection).|File|
 |Edit|Choose "Edit" from menu bar.|Edit menu predefined by Windows Explorer.|Edit|
-|View|Choose "View" from menu bar.|View menu predefined by Windows Explorer, with some additions and removals.|View|
+|View|Choose "View" from menu bar.|View menu predefined by Windows Explorer, with some items added and removed.|View|
 |Favorites|Choose "Favorites" from menu bar.|Favorites menu predefined by TE.|Favorites|
 |Tools|Choose "Tools" from menu bar.|None.|Normal|
 |Help|Choose "Help" from menu bar.|Help menu predefined by TE.|Help|

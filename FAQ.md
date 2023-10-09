@@ -1,4 +1,4 @@
-# After I refresh Downloads folder on Windows 10, it reverts to "Group by date".
+# After I refresh Downloads folder on Windows 10, it unexpectedly reverts to "Group by date".
 **Answer:** 
 Uncheck "File Explorer Options" in "Tools > Options > List > Style".
 
@@ -26,7 +26,7 @@ This will add 2 pixels at the left and right of each button.
 
 # How can I change Tablacus' application icon?
 **Answer:** 
-Use "Application Icon" add-on to change TE icon to something else.
+Use [Application Icon](https://github.com/tablacus/TablacusExplorerAddons/wiki/appicon) add-on to change TE icon to something else.
 
 # How to fix white name column?
 If your name column looks like this: 
@@ -54,7 +54,7 @@ Uncheck Tools -> Options -> List -> Style -> Advanced -> Background color on sor
 
 # How can I set the position and path for a new tab?
 **Answer:** 
-You have to install the "tab position" add-on. Then, in the options of this add-on select "last".
+You have to install the [Tab position](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabposition) add-on. Then, in the options of this add-on select "last".
 
 ![](https://user-images.githubusercontent.com/96446416/152417666-520149b3-a43c-448b-9576-03d9ae6ec4a0.png)
 

@@ -1,1 +1,0 @@
-![options menus edit](https://github.com/tablacus/TablacusExplorer/wiki/image/options/menus_edit.png)

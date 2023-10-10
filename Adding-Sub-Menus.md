@@ -1,6 +1,4 @@
-# Adding Sub Menus
-
-If you don't want many entries polluting the root of you Favorites entries you may want to categorize entries into sub menus.
+If you don't want many entries polluting the root of your menu, you may want to categorize entries into sub menus.
 
 ## Method 1 - Enclose
 To add sub category to a menu you must add two additional entries, one before and one after all the items you wish to enclose in that menu.

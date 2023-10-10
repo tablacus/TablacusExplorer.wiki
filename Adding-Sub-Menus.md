@@ -1,5 +1,3 @@
-![options menus favorites](https://github.com/tablacus/TablacusExplorer/wiki/image/options/menus_favorites.png)
-
 # Adding Sub Menus
 
 If you don't want many entries polluting the root of you Favorites entries you may want to categorize entries into sub menus.

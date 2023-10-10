@@ -40,7 +40,7 @@ Menu item. You can precede a shortcut key by `&`.
 Hot key (optional). It is always available when the focus is on a file list, even when the item is hidden due to "Filter".
 
 **Filter**  
-Condition to show the item.  
+Condition to show the item (optional).  
 You can specify ".folder" to [filter](https://github.com/tablacus/TablacusExplorer/wiki/Type-Filter) for folders as if it were a file name extension. The folder types include file folder, drive, system folder, network share and library.
 
 |Menu|Filter is blank|Filter is specified|
@@ -57,5 +57,5 @@ See [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type).
 You can click the "Test" button to run the command.
 
 **Icon**  
-Icon path and size.  
+Icon path and size (optional).  
 See [Options General - Icon](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-%E2%80%90-Icon).

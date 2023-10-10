@@ -1,1 +1,0 @@
-![options menus background](https://github.com/tablacus/TablacusExplorer/wiki/image/options/menus_background.png)

@@ -1,8 +1,10 @@
 **General**  
-Show or hide the folder tree  
+Show or hide the folder tree
 
 **Width**  
-Width of folder tree pane  
+Width of folder tree pane
+
+**Enumeration and Style**  
 
 These options affect the appearance and behavior of folder trees:
 * Enumeration

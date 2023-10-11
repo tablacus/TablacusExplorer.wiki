@@ -1,20 +1,20 @@
-#### Running TE
+### Running TE
 - [Installation](https://github.com/tablacus/TablacusExplorer/installation)
 - [Portable](https://github.com/tablacus/TablacusExplorer/Portable)
 - [Command line options](https://github.com/tablacus/TablacusExplorer/wiki/Command-line-options)
 
-#### Features
+### Features
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 - [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type) (Commands)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [Filters and Queries](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
 
-#### Adding functions
+### Adding functions
 - [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1)
 	- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
 - [Sample scripts](https://gist.github.com/tablacus)
 
-#### Options
+### Options
 - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)
 	- [Mouse](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-Mouse)
 - [Add-ons](https://github.com/tablacus/TablacusExplorer/wiki/options-addons)
@@ -26,11 +26,11 @@
 	- [Root](https://github.com/tablacus/TablacusExplorer/wiki/options-tree-root)
 - [List](https://github.com/tablacus/TablacusExplorer/wiki/options-list)
 	- [Style](https://github.com/tablacus/TablacusExplorer/wiki/options-list-style)
-	- [Filter]https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter
+	- [Filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter)
 - [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs)
 	- [Advanced](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs-advanced) (Panes)
 
-#### Questions and answers
+### Questions and answers
 - [FAQ](https://github.com/tablacus/TablacusExplorer/wiki/FAQ)
 - [Adding Sub Menus](https://github.com/tablacus/TablacusExplorer/wiki/Adding-Sub-Menus)
 - [Report a problem](https://github.com/tablacus/TablacusExplorer/wiki/report-problem)

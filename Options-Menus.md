@@ -21,16 +21,16 @@
 |System|Right-click TE title bar.|Application window menu predefined by Windows.|Normal|
 
 ## Menu level settings
-Note: You do not need to click the "Replace" button after changing these settings.
+Note: You do not need to click the Replace button after changing these settings.
 
 **Base**  
 This setting indicates the base menu.  
-If you want to build the menu from sketch without base menu, set it to "Normal".
+If you want to build the menu from scratch without base menu, set it to "Normal".
 
 **Position**  
 Position relative to base menu items at which the items will be added.
-* 0, 1, ... = before the first, second, etc.
-* -1, -2, ... = after the last, second last, etc.
+* 0 and above (0, 1, ...) = before the first, second, etc.
+* -1 and below (-1, -2, ...) = after the last, second last, etc.
 
 ## Item level settings
 **Name**  
@@ -54,7 +54,7 @@ You can specify ".folder" to [filter](https://github.com/tablacus/TablacusExplor
 
 **Type and Options**  
 See [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type).  
-You can click the "Test" button to run the command.
+You can click the "Test" button to execute the command without closing the page.
 
 **Icon**  
 Icon path and size (optional).  

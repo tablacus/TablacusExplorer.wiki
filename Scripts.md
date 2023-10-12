@@ -4,5 +4,6 @@ You can find some useful scripts in past issues.
 * [Move selected items to a new folder](https://github.com/tablacus/TablacusExplorer/issues/679)
 * [Rename selected items to lowercase, UPPERCASE, Sentence case or Title Case](https://github.com/tablacus/TablacusExplorer/issues/679)
 * [Scroll horizontally by Shift + Mouse Wheel](https://github.com/tablacus/TablacusExplorer/issues/659)
+* [Toggle display of file name extension](https://github.com/tablacus/TablacusExplorer/issues/609)
 * [Start Tablacus maximized](https://github.com/tablacus/TablacusExplorer/issues/607)
 * [Disable context menus](https://github.com/tablacus/TablacusExplorer/issues/686)

@@ -4,14 +4,14 @@
 - [Command line options](https://github.com/tablacus/TablacusExplorer/wiki/Command-line-options)
 
 ### Features
-- [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 - [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type) (Commands)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [Filters and Queries](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
+- [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 
 ### Adding functions
-- [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1)
-	- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
+- [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
+- [Scripts](https://github.com/tablacus/TablacusExplorer/wiki/Scripts)
 - [Sample scripts](https://gist.github.com/tablacus)
 
 ### Options

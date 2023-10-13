@@ -2,7 +2,7 @@ You can use Windows and TE environment variables in:
 * Address bar
 * Options > Add-ons > Options -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
 * Options > Menus -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
-* Options > List > Filter ([permanent filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter))
+* Options > List > Filter
 * Options > Tabs -- New tab
 
 Environment variable names are not case-sensitive.

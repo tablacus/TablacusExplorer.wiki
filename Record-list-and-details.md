@@ -19,14 +19,14 @@ Move selected records up.
 **Down button**  
 Move selected records down.
 
-**Edit checkbox**  
+**Edit check box**  
 * Ticked: When you select a record, TE will put the record details on the page.
 * Cleared: When you select a record, TE will retain any record details on the page before selection.
 
 **OK button**  
-* Save all changes and close the page.
+* Save all changes and close the window.
 * TE will prompt you if you have entered any detail but have not clicked the Add nor Replace button. If you reply "Yes", TE will work as if you had clicked the Replace button.
 
 **Cancel button**  
-Cancel any changes and close the page. No prompt.
+Cancel any changes and close the window. No prompt.
 

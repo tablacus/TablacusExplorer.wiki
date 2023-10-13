@@ -60,3 +60,8 @@ You have to install the [Tab position](https://github.com/tablacus/TablacusExplo
 
 To choose the path of the new tab go to Tools --> Options --> [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/Options-Tabs) --> Browse.
 From "Browse" you choose the folder that will open in the "New tab".
+
+# Quick Access Pane
+You can show the explorer native favorites or Quick Access panel by right-clicking on the tab and activating the [Show Frames](https://github.com/tablacus/TablacusExplorer/wiki/Type-Tabs#show-frames) option.
+
+![quick access](https://github.com/tablacus/TablacusExplorer/assets/34089121/9d422b9c-4ea8-4dad-b9ee-ea5069437954)

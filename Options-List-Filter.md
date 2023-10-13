@@ -1,5 +1,4 @@
-**Permanent Filters**  
-
+### Permanent Filters
 Under _Options > List > Filter_ you can setup persistent filters to permanently hide your files.
 Add file patterns like `*.bak` or `*.ini` to it. You can also filter folders by name say `Thumbs` one entry per line.
 

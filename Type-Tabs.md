@@ -36,7 +36,7 @@ Refresh the tab.
 Related add-on: [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wiki/refresh).
 
 ### Show frames
-Toggle "Windows Explorer" mode. See [Options List - Show frames](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Show-frames).
+Toggle "Windows Explorer" mode with which you can opt for "Details pane", "Preview pane" and "Navigation pane".
 
 ### Switch Explorer engine
 Incorrectly the same as "Show frames".

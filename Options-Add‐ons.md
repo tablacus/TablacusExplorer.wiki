@@ -60,15 +60,32 @@ TE builds a menu in this sequence:
 Hot key to invoke the add-on (optional).  
 Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 
+|Scope|Hot key will be effective in|
+|-|-|
+|All|TE window (file lists, folder trees and bars)|
+|List|File list|
+|Tree|Folder tree|
+|Edit|Rename text box|
+|Menus|Folder menu|
+
 **Mouse tab**  
 Mouse gesture to invoke the add-on (optional).  
 Related add-on: [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
+
+|Scope|Mouse gesture will be effective in|
+|-|-|
+|All|TE window (followings and bars)|
+|List|File list and file list background|
+|List(Background)|File list background|
+|Tree|Folder tree|
+|Tabs|Tab and tabs background|
+|Tabs(Background)|Tabs background|
 
 ## Standalone add-on options window
 * You can open the options page of an add-on quickly by a hot key or a tool bar button with:
 	* Type: JScript / JavaScript
 	* Options: AddonOptions("`AddOnID`");
-* You can find `(AddOnID)` under each add-on name in the list. It is also the folder name under TE addons folder.
+* You can find `(AddOnID)` under each add-on name on the list. It is also the folder name under TE addons folder.
 
 **Example**
 

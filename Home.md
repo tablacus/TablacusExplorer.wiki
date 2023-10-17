@@ -17,8 +17,10 @@
 ### Options
 - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)
 	- [Mouse](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-Mouse)
-- [Add-ons](https://github.com/tablacus/TablacusExplorer/wiki/options-addons)
-	- [Get Add-ons](https://github.com/tablacus/TablacusExplorer/wiki/options-addons-getaddons)
+- [Add-ons](https://github.com/tablacus/TablacusExplorer/wiki/Options-Add%E2%80%90ons)
+	- [Get Add-ons](https://github.com/tablacus/TablacusExplorer/wiki/Options-Get-Add%E2%80%90ons)
+	- [Get Icons](https://github.com/tablacus/TablacusExplorer/wiki/Options-Get-Icons)
+	- [Get Language file](https://github.com/tablacus/TablacusExplorer/wiki/Options-Get-Language-file)
 - [Menus](https://github.com/tablacus/TablacusExplorer/wiki/options-menus)
 	- [Default](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-default) (File type associations)
 	- [Alias](https://github.com/tablacus/TablacusExplorer/wiki/options-menus-alias) (Command alias)

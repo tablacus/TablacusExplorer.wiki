@@ -41,22 +41,22 @@ Middle-click then move up/down = Scroll the list.
 ## Common options
 You can find these tabs on many add-on options pages.
 
-**Icon tab**  
+### Icon tab
 Icon path and size (optional).  
 You can use [environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) here.
 
-**Position tab**  
+### Position tab
 Position of button or tool bar on TE window.  
 The button or tool bar will appear in every pane if you put it in an "Internal" bar (previously named "Inner" bar).
 
-**Menus tab**  
+### Menus tab
 Menu item to invoke the add-on (optional).
 
 TE generates a menu in this sequence:  
-1.&nbsp;[Options Menus](https://github.com/tablacus/TablacusExplorer/wiki/Options-Menus)  
-2.&nbsp;Add-on sequence
+1.&nbsp; [Options Menus](https://github.com/tablacus/TablacusExplorer/wiki/Options-Menus)  
+2.&nbsp; Add-on sequence
 
-**Key tab**  
+### Key tab
 Hot key to invoke the add-on (optional).  
 Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 
@@ -68,7 +68,7 @@ Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/ke
 |Edit|Rename text box|
 |Menus|Folder menu|
 
-**Mouse tab**  
+### Mouse tab
 [Mouse gesture](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures) to invoke the add-on (optional).  
 Related add-on: [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 

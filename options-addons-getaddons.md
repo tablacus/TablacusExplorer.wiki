@@ -1,1 +1,0 @@
-![options addons getaddons](https://github.com/tablacus/TablacusExplorer/wiki/image/options/getaddons.png)

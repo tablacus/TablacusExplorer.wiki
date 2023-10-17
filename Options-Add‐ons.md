@@ -21,7 +21,8 @@ Go to the options page of the add-on.
 Enable/disable the add-on.
 
 **Sort button**  
-Sort the list by name, publication date or add-on ID.
+Sort the list by name, publication date or add-on ID; OR  
+Cancel sorting.
 
 **Up/Down button**  
 Click = Move selected add-on up/down.  

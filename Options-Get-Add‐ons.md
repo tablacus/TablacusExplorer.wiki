@@ -15,7 +15,7 @@ Open the Wiki page of the add-on.
 Download, install and enable the add-on.
 
 **Sort button**  
-Sort the list by name, date modified or add-on ID.
+Sort the list by name, publication date or add-on ID.
 
 **Mouse**  
 Middle-click then move up/down = Scroll the list.

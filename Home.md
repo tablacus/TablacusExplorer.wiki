@@ -7,6 +7,7 @@
 - [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type) (Commands)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [Filters and Queries](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
+- [Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 
 ### Adding functions

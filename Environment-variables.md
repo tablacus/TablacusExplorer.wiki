@@ -1,6 +1,6 @@
 You can use Windows and TE environment variables in:
 * Address bar
-* Options > Add-ons > Options -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
+* Options > Add-ons > Options -- Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
 * Options > Menus -- Name / Options (for certain [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type)) / Icon path
 * Options > List > Filter
 * Options > Tabs -- New tab

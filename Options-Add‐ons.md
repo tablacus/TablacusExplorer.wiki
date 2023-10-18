@@ -67,7 +67,7 @@ Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/ke
 |List|File list|
 |Tree|Folder tree|
 |Edit|Rename text box|
-|Menus|Folder menu|
+|Menus|[Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)|
 
 ### Mouse tab
 [Mouse gesture](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures) to invoke the add-on (optional).  

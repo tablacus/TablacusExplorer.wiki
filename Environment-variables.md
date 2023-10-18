@@ -14,9 +14,9 @@ Environment variable names are not case-sensitive.
 |%Current%|Path of current tab|Yes|"C:\Program Files"|
 |%Selected%|Paths of selected items in current file list (in one line [§](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Process-selected-items-in-view-sequence)), OR|Yes|"C:\Program Files\Common Files" "C:\Program Files\Windows NT"|
 ||Path of selected tree node when the focus is on a folder tree, OR|Yes|"C:\Program Files (x86)"|
-||Path of right-clicked item on a "folder menu"|Yes|"C:\Windows\Downloaded Program Files"|
+||Path of right-clicked item on a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)|Yes|"C:\Windows\Downloaded Program Files"|
 |%TreeSelected%|Path of selected tree node|Yes|"C:\Program Files (x86)"|
-|%MenuSelected%|Path of selected item on a "folder menu" ([Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on > "Menus" only)|Yes|"C:\Windows\Downloaded Program Files"|
+|%MenuSelected%|Path of selected item on a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)|Yes|"C:\Windows\Downloaded Program Files"|
 |%Installed%|Drive on which TE is installed||D:|
 |%TE_Config%|Path of TE config folder|NO|D:\Apps\Tablacus Explorer\config|
 |%AddonStatus:`AddonID`%|Status of the add-on: `on` or `off`|||

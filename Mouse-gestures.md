@@ -20,6 +20,9 @@ Example:
 2D = Press right button, move down then release right button  
 S8 = Shift + wheel scroll up
 
-You can use [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) add-on to assign a gesture to a TE command.  
-See [Options General Mouse](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-Mouse).  
+You can set up a gesture to invoke  
+•&nbsp; a TE command through [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse) add-on, or  
+•&nbsp; an add-on through [Mouse tab](https://github.com/tablacus/TablacusExplorer/wiki/Options-Add%E2%80%90ons#mouse-tab).
+
+See: [Options General Mouse](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-Mouse).  
 Related add-on: Long press

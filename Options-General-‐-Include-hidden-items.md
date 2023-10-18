@@ -1,4 +1,4 @@
-Whether to show hidden items or not in a "folder menu". "Hide protected operating system files" option in "Windows Control Panel > Folder Options" also affects TE.  
+Whether to show hidden items or not in a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu). "Hide protected operating system files" option in "Windows Control Panel > Folder Options" also affects TE.  
 |Control Panel > Folder Options|TE Options|Show items with attribute|||
 |-|-|-|-|-|
 |Hide protected operating system files|General - Include hidden items|Hidden|Hidden + System||

@@ -59,7 +59,6 @@ TE generates a menu in this sequence:
 
 ### Key tab
 Hot key to invoke the add-on (optional).  
-Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key)
 
 |Scope|Hot key will be effective in|
 |-|-|
@@ -71,7 +70,6 @@ Related add-on: [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/ke
 
 ### Mouse tab
 [Mouse gesture](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures) to invoke the add-on (optional).  
-Related add-on: [Mouse](https://github.com/tablacus/TablacusExplorerAddons/wiki/mouse)
 
 |Scope|Mouse gesture will be effective in|
 |-|-|

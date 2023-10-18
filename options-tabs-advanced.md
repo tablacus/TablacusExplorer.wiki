@@ -1,1 +1,0 @@
-![options tabs advanced](https://github.com/tablacus/TablacusExplorer/wiki/image/options/tabs_advanced.png)

@@ -14,6 +14,7 @@
 - [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
 - [Scripts](https://github.com/tablacus/TablacusExplorer/wiki/Scripts)
 - [Sample scripts](https://gist.github.com/tablacus)
+- [WebView2 extension](https://github.com/tablacus/TablacusExplorer/wiki/WebView2-extension)
 
 ### Options
 - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)

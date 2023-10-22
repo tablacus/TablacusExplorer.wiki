@@ -33,7 +33,7 @@ Drag-and-drop = Re-position an add-on.
 Middle-click then move up/down = Scroll the list.
 
 ## Sequence
-* If an add-on is configured as a button or a tool bar, its sequence on the list reflects its sequence on TE window.
+* Buttons and tool bars in the same [position](https://github.com/tablacus/TablacusExplorer/wiki/Options-Add%E2%80%90ons#position-tab) are arranged in add-on sequence. However "Inner" versions take precedence.
 * Add-ons are executed in reversed sequence. Therefore if several add-ons work on the same thing (e.g. file icon), the first one ususally overrides the others.
 * Filtering (by Search button) and sorting (by Sort button) just present the list in alternative ways. They do not affect the actual sequence.
 

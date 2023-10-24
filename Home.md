@@ -4,11 +4,12 @@
 - [Command line options](https://github.com/tablacus/TablacusExplorer/wiki/Command-line-options)
 
 ### Features
+- [Window structure](https://github.com/tablacus/TablacusExplorer/wiki/Window-structure)
 - [Type](https://github.com/tablacus/TablacusExplorer/wiki/Type) (Commands)
-- [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 - [Filters and Queries](https://github.com/tablacus/TablacusExplorer/wiki/filters-and-queries)
 - [Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
+- [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
 
 ### Adding functions
 - [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)

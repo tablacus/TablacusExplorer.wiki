@@ -36,7 +36,7 @@ Environment variable names are not case-sensitive.
 |%Focused%|Path of focused item|No|C:\Program Files\Windows NT\TableTextService\TableTextServiceAmharic.txt|
 |%FocusedName%|Name of focused item (without extension)||TableTextServiceAmharic|
 |%Attrib%|Attributes (Read-only / Archive / System / Hidden) of focused item||-R +A -S -H|
-|%TimeStamp:[`format`](#dt)%|Modified date and time of focused item||2009/6/11 05:04:22|
+|%TimeStamp:[`format`](#datetime-format)%|Modified date and time of focused item||2009/6/11 05:04:22|
 |%FileContents%|Text contents of focused item [[1]](#1)||[System]<br>LangId = LANG_AMHARIC, SUBLANG_AMHARIC_ETHIOPIA …|
 |%Other%|Path of current tab on next pane|Yes|"C:\Program Files (x86)"|
 |%Clipboard%|Contents of Windows Clipboard [[1]](#1):|||
@@ -50,7 +50,7 @@ Environment variable names are not case-sensitive.
 |%X-Finder%|Path of TE folder with \ appended|No|D:\apps\Tablacus Explorer\ |
 |%SendTo%|Path of your "Send to" menu folder|No|C:\Users\CC\AppData\Roaming\Microsoft\Windows\SendTo|
 |%SysDir%|Path of System32 folder of Windows|No|C:\Windows\System32|
-|%DateTime:[`format`](#dt)%|Current date and time||2023/10/25 16:52:06|
+|%DateTime:[`format`](#datetime-format)%|Current date and time||2023/10/25 16:52:06|
 
 <a id="1">[1]</a> The variable may contain multiple lines. It should be processed by JScript `ExtractMacro(te, "%variable%")`.  
 <a id="2">[2]</a> Use "Order of clipboard" add-on to ensure that the items will be in sequence.
@@ -60,5 +60,5 @@ See [Options List - Date](https://github.com/tablacus/TablacusExplorer/wiki/Opti
 |Code|Format defined in Windows Control Panel > Regional and Language|
 |-|-|
 |ddddd|Short date|
-|dddddd|Complete date|
-|tt|Complete time|
+|dddddd|Long date|
+|tt|Long time|

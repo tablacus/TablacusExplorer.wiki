@@ -29,7 +29,7 @@ Environment variable names are not case-sensitive.
 ### Provided by [X-Finder](https://github.com/tablacus/TablacusExplorerAddons/wiki/xfinder) add-on
 |TE environment variable|Description|In quotes if needed|Example|
 |-|-|-|-|
-|%Address%|Path of current tab|No|C:\Program Files\Windows NT\TableTextService|
+|%Address%|Path of current tab OR last entered command|No|C:\Program Files\Windows NT\TableTextService|
 |%TabName%|Name of current tab||TableTextService|
 |%TabColor%|Codes of background and text colors of current tab (set by [Color labels](https://github.com/tablacus/TablacusExplorerAddons/wiki/colorlabels), [Change tab color](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolor) or [Tab color plus](https://github.com/tablacus/TablacusExplorerAddons/wiki/tabcolorplus) add-on) [[1]](#1)||#ffff80<br>#0000ff|
 |%CurrentSelected%|Paths of selected items in current file list (in one line, in sequence)|Yes|"C:\Program Files\Windows NT\TableTextService\en-US" "C:\Program Files\Windows NT\TableTextService\TableTextServiceArray.txt"|
@@ -52,11 +52,11 @@ Environment variable names are not case-sensitive.
 |%SysDir%|Path of System32 folder of Windows|No|C:\Windows\System32|
 |%DateTime:[`format`](#dt)%|Current date and time||2023/10/25 16:52:06|
 
-<a href="#1">[1]</a> The variable may contain multiple lines. It should be processed by JScript `ExtractMacro(te, "%variable%")`.  
-<a href="#2">[2]</a> Use "Order of clipboard" add-on to ensure that the items will be in sequence.
+<a id="1">[1]</a> The variable may contain multiple lines. It should be processed by JScript `ExtractMacro(te, "%variable%")`.  
+<a id="2">[2]</a> Use "Order of clipboard" add-on to ensure that the items will be in sequence.
 
-**<a href="#dt">Date/time format</a>**  
-See [Options List - Date](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date). However the followings take precedence:
+#### Date/time format
+See [Options List - Date](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date). However, the followings take precedence:
 |Code|Format defined in Windows Control Panel > Regional and Language|
 |-|-|
 |ddddd|Short date|

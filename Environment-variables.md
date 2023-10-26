@@ -52,10 +52,10 @@ Environment variable names are not case-sensitive.
 |%SysDir%|Path of System32 folder of Windows|No|C:\Windows\System32|
 |%DateTime:[`format`](#dt)%|Current date and time||2023/10/25 16:52:06|
 
-[[[1|https://github.com/tablacus/TablacusExplorer/wiki/Environment-variables#1]]] The variable may contain multiple lines. It should be processed by JScript `ExtractMacro(te, "%variable%")`.  
-[[[2|https://github.com/tablacus/TablacusExplorer/wiki/Environment-variables#2]]] Use "Order of clipboard" add-on to ensure that the items will be in sequence.
+<a href="#1">[1]</a> The variable may contain multiple lines. It should be processed by JScript `ExtractMacro(te, "%variable%")`.  
+<a href="#2">[2]</a> Use "Order of clipboard" add-on to ensure that the items will be in sequence.
 
-**[[Date/time format|https://github.com/tablacus/TablacusExplorer/wiki/Environment-variables#dt]]**  
+**<a href="#dt">Date/time format</a>**  
 See [Options List - Date](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-%E2%80%90-Date). However the followings take precedence:
 |Code|Format defined in Windows Control Panel > Regional and Language|
 |-|-|

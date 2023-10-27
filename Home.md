@@ -1,5 +1,6 @@
 ### Running TE
 - [Installation](https://github.com/tablacus/TablacusExplorer/wiki/installation)
+- [Patches](https://github.com/tablacus/TablacusExplorer/issues/692)
 - [Portable](https://github.com/tablacus/TablacusExplorer/wiki/Portable)
 - [Command line options](https://github.com/tablacus/TablacusExplorer/wiki/Command-line-options)
 

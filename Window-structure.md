@@ -19,4 +19,6 @@
 
 ### Styling
 * TE is based on a web browser. You can customize it appearance through CSS using add-ons.
-* Each tab is a barebone Windows Explorer. You can customize it appearance using add-ons.
+* Each tab is a barebone Windows Explorer.
+	* You can customize it appearance and behaviour using add-ons.
+	* Certain options in "Windows Control Panel > Folder Options" are effective in a tab.

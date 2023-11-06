@@ -10,13 +10,16 @@ Specify a menu. Any items within an Open/Close pair are the menu options.
 Nest the pairs to specify sub-menus.
 
 **Separator**  
-A separator line.
+A separator line.  
+Alternatively, you can specify `-` in the Name field on the page.
 
 **Break**  
-Column/row break without any separator.
+Column/row break without any separator.  
+Alternatively, you can specify `/` in the Name field on the page.
 
 **BarBreak**  
-Column/row break with a separator line.
+Column/row break with a separator line.  
+Alternatively, you can specify `//` in the Name field on the page.
 
 See: [Options General - Icon](https://github.com/tablacus/TablacusExplorer/wiki/Options-General-%E2%80%90-Icon)  
 Related add-on: [Folder list menu](https://github.com/tablacus/TablacusExplorerAddons/wiki/folderlistmenu)

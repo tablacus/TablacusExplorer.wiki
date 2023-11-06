@@ -4,6 +4,7 @@
 * If you want to hide any item from a menu, use "Menu item filter" add-on.
 * To remove a whole menu from menu bar, use [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on with  
 	#Menu`MenuName` { display: none; }
+* When you invoke a menu, you can keep Shift key pressed to show certain advanced items from Windows Explorer.
 
 |Menu|How to invoke the menu|Base menu|"Base"|
 |-|-|-|-|
@@ -34,7 +35,7 @@ Position relative to base menu items at which the items will be added.
 
 ## Item level settings
 **Name**  
-Menu item. You can precede a shortcut key by `&`.
+Menu item. You can precede a shortcut key by `&`. `&&` stands for a single &.
 
 **Key**  
 Hot key (optional). It is always available when the focus is on a file list, even when the item is hidden due to "Filter".

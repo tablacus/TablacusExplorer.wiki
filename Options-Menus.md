@@ -35,7 +35,7 @@ Position relative to base menu items at which the items will be added.
 
 ## Item level settings
 **Name**  
-Menu item. You can precede a shortcut key by `&`. `&&` stands for a single &.
+Menu item. You can precede a shortcut key by `&`. `&&` stands for a single &.<br>
 To enable translation, keep Shift key pressed when you click the Add button or Replace button.
 
 **Key**  

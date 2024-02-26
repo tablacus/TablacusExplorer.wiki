@@ -18,7 +18,7 @@
 ![struct3](https://github.com/tablacus/TablacusExplorer/assets/34089121/861c541e-c5ef-446c-990a-188a0c051998)
 
 ### Styling
-* TE is based on a web browser. You can customize it appearance through CSS using add-ons.
+* TE is based on a web browser (Internet Explorer). You can customize its appearance through CSS using add-ons.
 * Each tab is a barebone Windows Explorer.
-	* You can customize it appearance and behaviour using add-ons.
+	* You can customize its appearance and behaviour using add-ons.
 	* Certain options in "Windows Control Panel > Folder Options" are effective in a tab.

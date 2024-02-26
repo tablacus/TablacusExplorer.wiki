@@ -32,4 +32,5 @@ Open a TE Options page.
 |Tabs||Tabs|
 ||Advanced|(not available)|
 
-You can find `(AddOnID)` under each add-on name in "Tools > Add-ons". It is also the folder name under TE addons folder.
+* You can find `(AddOnID)` under each add-on name in "Tools > Add-ons". It is also the folder name under TE addons folder.
+* You can select a menu item when you open a menu page by specifying an item number. It starts from 0. Example: select the second item on Tabs menu: `Menus&Menus=Tabs,1`

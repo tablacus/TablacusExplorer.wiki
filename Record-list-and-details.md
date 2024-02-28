@@ -26,7 +26,7 @@ Move selected records down.
 **Record list**
 * Click / Ctrl+Click / Shift+Click: Select and deselect items.
 * Right-Click: Deselect all items (not available for certain add-ons).
-* Alt+Click: Move selected items up above or down below the item you Alt+Click (available in patched version of TE and certain add-ons).
+* Alt+Click: Move selected items up above or down below the item you Alt+Click (available in [patched version](https://github.com/tablacus/TablacusExplorer/issues/692) of TE and certain add-ons).
 
 **OK button**  
 * Save all changes and close the window.

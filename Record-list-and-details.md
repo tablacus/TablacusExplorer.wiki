@@ -23,10 +23,14 @@ Move selected records down.
 * Ticked: When you select a record, TE will put the record details on the page.
 * Cleared: When you select a record, TE will retain any record details on the page before selection.
 
+**Record list**
+* Click / Ctrl+Click / Shift+Click: Select and deselect items.
+* Right-Click: Deselect all items (not available on certain add-ons).
+* Alt+Click: Move selected items up above or down below the item you Alt+Click.
+
 **OK button**  
 * Save all changes and close the window.
 * TE will prompt you if you have entered any detail but have not clicked the Add nor Replace button. If you reply "Yes", TE will work as if you had clicked the Replace button.
 
 **Cancel button**  
 Cancel any changes and close the window. No prompt.
-

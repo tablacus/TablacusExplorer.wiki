@@ -30,6 +30,7 @@ Ctrl+Click = Move selected add-on to the top/bottom.
 
 **Mouse**  
 Drag-and-drop = Re-position an add-on.  
+Alt+Click = Move selected add-on up above or down below the add-on you Alt+Click (available in [patched version](https://github.com/tablacus/TablacusExplorer/issues/692) of TE).  
 Middle-click then move up/down = Scroll the list.
 
 ## Sequence

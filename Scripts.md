@@ -5,6 +5,7 @@ You can find some useful scripts in past issues.
 * [Move selected items to a new sub-folder (no refresh)](https://github.com/tablacus/TablacusExplorer/issues/710)
 * [Rename selected items to lowercase, UPPERCASE, Sentence case or Title Case](https://github.com/tablacus/TablacusExplorer/issues/679)
 * [Scroll horizontally by Shift + Mouse Wheel](https://github.com/tablacus/TablacusExplorer/issues/659)
+* [Enlarge/shrink icons in file lists by Ctrl + Mouse Wheel under Frame mode](https://github.com/tablacus/TablacusExplorer/issues/744)
 * [Toggle display of file name extension](https://github.com/tablacus/TablacusExplorer/issues/609)
 * [Start Tablacus maximized](https://github.com/tablacus/TablacusExplorer/issues/607)
 * [Disable native hot keys, right-clicks and context menus](https://github.com/tablacus/TablacusExplorer/issues/686)

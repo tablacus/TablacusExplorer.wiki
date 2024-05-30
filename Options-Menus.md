@@ -39,7 +39,7 @@ Menu item. You can precede a shortcut key by `&`. `&&` stands for a single &.<br
 To enable translation, keep Shift key pressed when you click the Add button or Replace button.
 
 **Key**  
-Hot key (optional). It is always available when the focus is on a file list, even when the item is hidden due to "Filter".
+Hot key (optional). It is always available when the focus is on a file list (or folder tree for Tree menu), even when the item is hidden due to "Filter".
 
 **Filter**  
 Condition to show the item (optional).  

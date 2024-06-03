@@ -1,8 +1,15 @@
 TE is based on a web browser. [WebView2 extension](https://tablacus.github.io/tewv2.html) switches TE from Internet Explorer to Microsoft Edge.
 
 Advantages:
-- [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview) and [Preview window](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewwindow) add-ons can show animation, instead of still, for certain animated image types such as APNG.
-- Certain elements, such as check box, look similarly to those on Edge.
+- Autofill is available to certain input text boxes.
+- Certain elements look similarly to those on Edge.
+- [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview) and [Preview window](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewwindow) add-ons:
+	- can show PDF.
+	- can show animation, instead of still, for certain animated image types such as APNG.
 - Latest JavaScript and CSS syntax are available for scripting and [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on.
+
+Disadvantages:
+- For each add-on that has default settings, you must open its Options page once to accept the settings after you enable it.
+- It consumes extra memories.
 
 Related add-on: "WebView2 (Edge Blink engine)"

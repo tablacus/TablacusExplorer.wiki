@@ -21,6 +21,9 @@ Related add-ons: Lock only disables "Close tab" / Protect tabs.
 ### Previous tab / Next tab
 Switch to previous/next tab.
 
+### Move left / right
+Move current tab one tab left / right, with wraparound.
+
 ### Up
 Go one level up in folder tree.  
 If you keep Ctrl key pressed when you invoke this operation, TE will open the target path in a new tab.  
@@ -37,7 +40,7 @@ Related add-on: [Refresh](https://github.com/tablacus/TablacusExplorerAddons/wik
 
 ### Show frames
 Toggle "Windows Explorer" mode in which you can opt for "Details pane", "Preview pane" and/or "Navigation pane".  
-Related add-ons: Show frames button, [Frame pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/framepane)
+Related add-ons: Show frames button, Frame plus, [Frame pane](https://github.com/tablacus/TablacusExplorerAddons/wiki/framepane)
 
 ### Switch Explorer engine
 Incorrectly the same as "Show frames".

@@ -19,10 +19,10 @@ With a locked tab, navigation and closure are disabled. Any navigation will go t
 Related add-ons: Lock only disables "Close tab" / Protect tabs.
 
 ### Previous tab / Next tab
-Switch to previous/next tab.
+Switch to previous/next tab, with wraparound.
 
 ### Move left / right
-Move current tab one tab left / right, with wraparound.
+Move current tab one tab left/right, with wraparound.
 
 ### Up
 Go one level up in folder tree.  

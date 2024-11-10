@@ -1,6 +1,6 @@
 * "Folder menu" is a feature common to several add-ons.
 * It lets you browse your computer storage with a menu and sub-menus.
-* See Appendix B of the [PDF](https://github.com/ccfs/TablacusExplorer/issues/1) for details.
+* See Section 3.8 of the [PDF](https://github.com/ccfs/TablacusExplorer/issues/1) for details.
 
 Folder menu of [Address bar](https://github.com/tablacus/TablacusExplorerAddons/wiki/addressbar) - folders only  
 ![a](https://github.com/tablacus/TablacusExplorer/assets/34089121/d583103d-7324-45a6-af0f-298bcb74bcd7)

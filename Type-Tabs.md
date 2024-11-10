@@ -22,7 +22,7 @@ Related add-ons: Lock only disables "Close tab" / Protect tabs.
 Switch to previous/next tab.
 
 ### Move left / right
-Move current tab one tab left/right.
+Move current tab one tab left/right ([patched version](https://github.com/tablacus/TablacusExplorer/issues/692)).
 
 ### Up
 Go one level up in folder tree.  

@@ -1,8 +1,8 @@
 Apply a name filter to current file list.  
 
 **Options**  
-Name filter either in a common format or in a regular expression.  
-* Common Format
+Name filter either in a wildcard format or in a regular expression.  
+* Wildcard Format
 	* A text pattern accepting `*` and `?` as wildcards
 	* `*` stands for any number of any characters
 	* `?` stands for any one character
@@ -15,6 +15,7 @@ Name filter either in a common format or in a regular expression.
 * Regular Expression
 	* Surrounded by /
 	* Case sensitive, unless "i" is appended
+	* See [JavaScript RegExp Reference](https://www.w3schools.com/jsref/jsref_obj_regexp.asp) for a complete reference
 	* Examples:
 		* /^C/ - Match item name starting with C
 		* /^C/i - Match item name starting with C or c

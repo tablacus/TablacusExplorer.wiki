@@ -25,7 +25,7 @@ Switch to previous/next tab.
 Move current tab one tab left/right ([patched version](https://github.com/tablacus/TablacusExplorer/issues/692)).
 
 ### Up
-Go one level up in folder tree.  
+Go one level up in folder tree, OR the searched folder of a result list.  
 If you keep Ctrl key pressed when you invoke this operation, TE will open the target path in a new tab.  
 Related add-on: [Up](https://github.com/tablacus/TablacusExplorerAddons/wiki/up).
 

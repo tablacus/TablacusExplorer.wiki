@@ -10,6 +10,6 @@ Advantages:
 
 Disadvantages:
 - For each add-on that has default settings, you must open its Options page once to accept the settings after you enable it.
-- It consumes extra memories.
+- It consumes extra memory.
 
 Related add-on: "WebView2 (Edge Blink engine)"

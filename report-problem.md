@@ -26,7 +26,7 @@ By providing detailed information, you can assist in pinpointing the specific ar
 
 ---
 
-# 日本語版
+# 日本語版(Japanese version)
 
 ## 🛠️ 問題を報告する方法
 

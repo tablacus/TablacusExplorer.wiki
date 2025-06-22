@@ -160,8 +160,7 @@ wsh.Popup(ar.join("
 ```js
 const FV = await GetFolderView();
 const FolderItem = await FolderItem;
-wsh.Popup([await FolderItem.Name, await FolderItem.Path].join("
-"));
+wsh.Popup([await FolderItem.Name, await FolderItem.Path].join("\n"));
 ```
 
 Synchronous:
@@ -169,8 +168,7 @@ Synchronous:
 ```js
 const FV = await GetFolderView();
 const FolderItem = await FolderItem;
-wsh.Popup(await Promise.all([FolderItem.Name, FolderItem.Path]).join("
-"));
+wsh.Popup(await Promise.all([FolderItem.Name, FolderItem.Path]).join("\n"));
 ```
 
 Asynchronous:
@@ -179,8 +177,7 @@ Asynchronous:
 const FV = await GetFolderView();
 const FolderItem = await FolderItem;
 Promise.all([FolderItem.Name, FolderItem.Path]).then(function (r) {
-    wsh.Popup(r.join("
-"));
+    wsh.Popup(r.join("\n"));
 });
 ```
 

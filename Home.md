@@ -11,6 +11,7 @@
 - [Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
+- [JavaScript for Blink Edition](https://github.com/tablacus/TablacusExplorer/wiki/JavaScript-for-Blink-Edition)
 
 ### Adding functions
 - [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)

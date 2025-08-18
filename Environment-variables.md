@@ -15,7 +15,7 @@ Environment variable names are not case-sensitive.
 ||Path of selected tree node when the focus is on a folder tree, OR|Yes|"C:\Program Files (x86)"|
 ||Path of right-clicked item on a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)|Yes|"C:\Windows\Downloaded Program Files"|
 |%TreeSelected%|Path of selected tree node|Yes|"C:\Program Files (x86)"|
-|%MenuSelected%|Path of selected item on a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu) ([Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on > "Menus" only)|Yes|"C:\Windows\Downloaded Program Files"|
+|%MenuSelected%|Path of selected item on a [folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)|Yes|"C:\Windows\Downloaded Program Files"|
 |%Installed%|Drive on which TE is installed||D:|
 |%TE%|Path of TE folder ([patch](https://github.com/tablacus/TablacusExplorer/issues/692) required)|No|D:\apps\Tablacus Explorer|
 |%TE_Config%|Path of TE config folder|No|D:\apps\Tablacus Explorer\config|

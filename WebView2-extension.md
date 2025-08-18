@@ -9,7 +9,7 @@ Advantages:
 - Latest JavaScript and CSS syntax are available for scripting and [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on.
 
 Disadvantages:
-- For each add-on that has default settings, you must open its Options page once to accept the settings after you enable it.
+- For each add-on that has default settings, you must open its Options page once to accept the defaults after you have enabled it. See [AO-392](https://github.com/tablacus/TablacusExplorerAddons/issues/392#issuecomment-2829743921).
 - It consumes extra memory.
 
 Related add-on: "WebView2 (Edge Blink engine)"

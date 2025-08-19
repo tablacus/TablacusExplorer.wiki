@@ -30,7 +30,7 @@ Ctrl+Click = Move selected add-on to the top/bottom.
 
 **Mouse**  
 Drag-and-drop = Re-position an add-on.  
-Alt+Click = Move selected add-on up above or down below the add-on you Alt+Click (available in [patched version](https://github.com/tablacus/TablacusExplorer/issues/692) of TE).  
+Alt+Click = Move selected add-on up above or down below the add-on you Alt+Click ([patch](https://github.com/tablacus/TablacusExplorer/issues/692) required).  
 Middle-click then move up/down = Scroll the list.
 
 ## Sequence
@@ -63,7 +63,7 @@ Hot key to invoke the add-on (optional).
 
 |Scope|Hot key will be effective in|
 |-|-|
-|All|TE window (file lists, folder trees and bars)|
+|All|TE window (file lists, folder trees and inpu bars)|
 |List|File list|
 |Tree|Folder tree|
 |Edit|Rename text box|
@@ -74,12 +74,13 @@ Hot key to invoke the add-on (optional).
 
 |Scope|Mouse gesture will be effective in|
 |-|-|
-|All|TE window (followings and bars)|
+|All|TE window (followings and input bars)|
 |List|File list and file list background|
 |List(Background)|File list background|
 |Tree|Folder tree|
-|Tabs|Tab and tabs background|
-|Tabs(Background)|Tabs background|
+|Tabs|Tab bar and tab bar background|
+|Tabs(Background)|Tab bar background|
+|Menus(Close)|[Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu) ([patch](https://github.com/tablacus/TablacusExplorer/issues/692) required)|
 
 ## Shortcut to add-on options
 * You can open the options page of an add-on quickly by a hot key or a tool bar button with:

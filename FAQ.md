@@ -2,7 +2,16 @@
 See [AO-392](https://github.com/tablacus/TablacusExplorerAddons/issues/392#issuecomment-2829743921).
 
 # Cannot refresh or expand cloud drives.
-See [TE-745](https://github.com/tablacus/TablacusExplorer/issues/745#issuecomment-2077440117).
+**Answer:** 
+Tick "Cloud Witness" on "Options > List > Style" page.
+
+<img width="752" height="562" alt="CloudWitness" src="https://github.com/user-attachments/assets/ba3db767-94a8-448d-966b-e28f85aeea21" />
+
+# Coloring file lists with an add-on does not work.
+**Answer:** 
+Uncheck unnecessary "[Explorer browser](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-Explorer-browser)" options on "Options > List > Style" page.
+
+<img width="752" height="562" alt="ExplorerBrowser" src="https://github.com/user-attachments/assets/fe6e6d23-3ec8-4178-9493-e64e30059801" />
 
 # After I refresh Downloads folder on Windows 10, it unexpectedly reverts to "Group by date".
 **Answer:** 

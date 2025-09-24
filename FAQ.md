@@ -1,3 +1,9 @@
+# TE does not work properly after fresh installation.
+See [AO-392](https://github.com/tablacus/TablacusExplorerAddons/issues/392#issuecomment-2829743921).
+
+# Cannot refresh or expand cloud drives.
+See [TE-745](https://github.com/tablacus/TablacusExplorer/issues/745#issuecomment-2077440117).
+
 # After I refresh Downloads folder on Windows 10, it unexpectedly reverts to "Group by date".
 **Answer:** 
 Uncheck "[File Explorer Options](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Style-%E2%80%90-File-Explorer-Options)" in "Tools > Options > List > Style".

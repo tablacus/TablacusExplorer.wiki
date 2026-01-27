@@ -10,7 +10,7 @@ Advantages:
 - Latest JavaScript and CSS syntax are available for scripting and [User style sheet](https://github.com/tablacus/TablacusExplorerAddons/wiki/usercss) add-on.
 
 Disadvantages:
-- For each add-on that has default settings, you must open its Options page once to accept the defaults after you have enabled it. So as a fresh installation of TE. See [AO-392](https://github.com/tablacus/TablacusExplorerAddons/issues/392#issuecomment-2829743921).
+- For each add-on that has default settings, you must open its Options page once to accept the defaults after you have enabled it. So is a fresh installation of TE. See [AO-392](https://github.com/tablacus/TablacusExplorerAddons/issues/392#issuecomment-2829743921).
 - Some portions of TE and add-ons cannot refresh display timely.
 - [Hot keys](https://github.com/tablacus/TablacusExplorer/wiki/Options-Add%E2%80%90ons#key-tab) (scope "All") do not work in the HTML part of TE window, i.e. input bars.
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures) do not work in the HTML part of TE window, e.g. tab bar.

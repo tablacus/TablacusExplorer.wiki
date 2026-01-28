@@ -74,7 +74,7 @@ Hot key to invoke the add-on (optional).
 
 |Scope|Mouse gesture will be effective in|
 |-|-|
-|All|TE window (except HTML part under WebView2)|
+|All|TE window (except HTML part under [WebView2](https://github.com/tablacus/TablacusExplorer/wiki/WebView2-extension))|
 |List|File list / File list background|
 |List(Background)|File list background|
 |Tree|Folder tree|

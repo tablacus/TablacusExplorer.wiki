@@ -35,10 +35,10 @@ Middle-click then move up/down = Scroll the list.
 
 ## Sequence
 * Buttons and bars in the same [position](https://github.com/tablacus/TablacusExplorer/wiki/Options-Add%E2%80%90ons#position-tab) are arranged in add-on sequence. However "Inner" versions take precedence.
-* Add-ons are executed in reversed sequence. Therefore if several add-ons work on the same thing (e.g. file icon), the first one ususally overrides the others.
+* If several add-ons work on the same thing (e.g. file icon), the first one ususally overrides the others.
 * Filtering (by Search button) and sorting (by Sort button) just present the list in alternative ways. They do not affect the actual sequence.
 
-![seq](https://github.com/tablacus/TablacusExplorer/assets/34089121/a6ebb73a-8287-4419-a591-01a78cd764dc)
+<img width="669" height="415" alt="seq" src="https://github.com/user-attachments/assets/12be0d8b-243e-41d3-843c-b309ad5cc3c9" />
 
 ## Common options
 You can find these tabs on many add-on options pages.
@@ -63,7 +63,7 @@ Hot key to invoke the add-on (optional).
 
 |Scope|Hot key will be effective in|
 |-|-|
-|All|TE window (file lists, folder trees and inpu bars)|
+|All|File list / Folder tree / Navigation pane / (IE only) Input bar|
 |List|File list|
 |Tree|Folder tree|
 |Edit|Rename text box|
@@ -74,11 +74,11 @@ Hot key to invoke the add-on (optional).
 
 |Scope|Mouse gesture will be effective in|
 |-|-|
-|All|TE window (followings and input bars)|
-|List|File list and file list background|
+|All|TE window (except HTML part under WebView2)|
+|List|File list / File list background|
 |List(Background)|File list background|
 |Tree|Folder tree|
-|Tabs|Tab bar and tab bar background|
+|Tabs|Tab bar / Tab bar background|
 |Tabs(Background)|Tab bar background|
 |Menus(Close)|[Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu) ([patch](https://github.com/tablacus/TablacusExplorer/issues/692) required)|
 

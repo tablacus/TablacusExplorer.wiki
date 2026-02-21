@@ -43,7 +43,8 @@ Hot key (optional). It is always available when the focus is on a file list (or 
 
 **Filter**  
 Condition to show the item (optional).  
-You can specify ".folder" to [filter](https://github.com/tablacus/TablacusExplorer/wiki/Type-Filter) for folders as if it were a file name extension. Folder types include file folder, drive, system folder, network computer, network share and library.
+You can specify ".folder" to [filter](https://github.com/tablacus/TablacusExplorer/wiki/Type-Filter) for folders as if it were a file name extension. Folder types include file folder, drive, system folder, network computer, network share and library.  
+You can use JScript to handle complex conditions that cannot be done by wildcards or Regular Expression. See [Custom Filter](https://github.com/tablacus/TablacusExplorer/issues/903#issuecomment-3858346765).
 
 |Menu|Filter is blank|Filter is specified|
 |-|-|-|

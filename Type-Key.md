@@ -49,6 +49,7 @@ Simulate keystrokes on TE window.
 |`^(cv)`|Ctrl+C then Ctrl+V|
 
 * "Print Screen" {PrtSc} cannot capture anything. However any specified modifier key will still be simulated.
+* Any modifier key really held down when this command is executed will be effective as if it were specified.
 * Type Key does not work for "Edit" of [Key](https://github.com/tablacus/TablacusExplorerAddons/wiki/key) add-on. Use this instead:
 	* Type: JScript / JavaScript
 	* Options: wsh.SendKeys("`key codes`");

@@ -2,7 +2,6 @@ TE is based on a web browser. [WebView2 extension](https://tablacus.github.io/te
 
 Advantages:
 - Autofill is available to certain input text boxes.
-- AltGr (right Alt) key works correctly for non-English western language keyboards.
 - Certain elements look similarly to those on Edge.
 - [Preview](https://github.com/tablacus/TablacusExplorerAddons/wiki/preview) and [Preview window](https://github.com/tablacus/TablacusExplorerAddons/wiki/previewwindow) add-ons:
 	- can show PDF.

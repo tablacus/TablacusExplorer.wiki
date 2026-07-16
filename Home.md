@@ -1,6 +1,6 @@
 ### Running TE
 - [Installation](https://github.com/tablacus/TablacusExplorer/wiki/installation)
-- [Patches](https://github.com/tablacus/TablacusExplorer/issues/692)
+- [Patches](https://github.com/ccfs/TablacusExplorer-Patch/releases)
 - [Portable](https://github.com/tablacus/TablacusExplorer/wiki/Portable)
 - [Command line options](https://github.com/tablacus/TablacusExplorer/wiki/Command-line-options)
 
@@ -14,7 +14,7 @@
 - [JavaScript for Blink Edition](https://github.com/tablacus/TablacusExplorer/wiki/JavaScript-for-Blink-Edition)
 
 ### Adding functions
-- [Add-ons](https://github.com/ccfs/TablacusExplorer/issues/1) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
+- [Add-ons](https://github.com/ccfs/TablacusExplorer-Patch/blob/main/TE%20Add-ons%20in%20Categories.pdf) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
 - [Scripts](https://github.com/tablacus/TablacusExplorer/wiki/Scripts)
 - [Sample scripts](https://gist.github.com/tablacus)
 - [WebView2 extension](https://github.com/tablacus/TablacusExplorer/wiki/WebView2-extension)

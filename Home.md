@@ -11,13 +11,12 @@
 - [Folder menu](https://github.com/tablacus/TablacusExplorer/wiki/Folder-menu)
 - [Mouse gestures](https://github.com/tablacus/TablacusExplorer/wiki/Mouse-gestures)
 - [Environment variables](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables)
-- [JavaScript for Blink Edition](https://github.com/tablacus/TablacusExplorer/wiki/JavaScript-for-Blink-Edition)
+- [WebView2 extension](https://github.com/tablacus/TablacusExplorer/wiki/WebView2-extension)
 
 ### Adding functions
 - [Add-ons](https://github.com/ccfs/TablacusExplorer-Patch/blob/main/TE%20Add-ons%20in%20Categories.pdf) -- [Wiki](https://github.com/tablacus/TablacusExplorerAddons/wiki)
 - [Scripts](https://github.com/tablacus/TablacusExplorer/wiki/Scripts)
 - [Sample scripts](https://gist.github.com/tablacus)
-- [WebView2 extension](https://github.com/tablacus/TablacusExplorer/wiki/WebView2-extension)
 
 ### Options
 - [General](https://github.com/tablacus/TablacusExplorer/wiki/options-general)
@@ -36,6 +35,11 @@
 	- [Filter](https://github.com/tablacus/TablacusExplorer/wiki/Options-List-Filter)
 - [Tabs](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs)
 	- [Advanced](https://github.com/tablacus/TablacusExplorer/wiki/options-tabs-advanced) (Panes)
+
+### Developers
+- [Tablacus Explorer Script Reference](https://www.tablacus.com/index_en.html)
+- [JavaScript for Blink Edition](https://github.com/tablacus/TablacusExplorer/wiki/JavaScript-for-Blink-Edition)
+- [DeepWiki](https://deepwiki.com/tablacus/TablacusExplorer)
 
 ### Questions and answers
 - [FAQ](https://github.com/tablacus/TablacusExplorer/wiki/FAQ)

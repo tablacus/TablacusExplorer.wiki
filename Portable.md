@@ -1,7 +1,7 @@
 You can install and run TE on a portable device which is subject to drive letter change.
 
 ### Portable button
-This button is available at input boxes that accept a path. Press this button to replace the drive with %Installed% [environment variable](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) so that TE can adapt to drive letter change.
+This button is available at input boxes that accept a path. Press this button to replace drive and folder path with an [environment variable](https://github.com/tablacus/TablacusExplorer/wiki/environment-variables) so that TE can adapt to drive letter and folder path change.
 
 ![button](https://github.com/tablacus/TablacusExplorer/assets/34089121/40373dfd-12ec-4af4-afe0-e0a027ee6ecb)
 
